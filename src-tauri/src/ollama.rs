@@ -51,8 +51,16 @@ fn schema() -> Value {
     })
 }
 
+/// Tokens of context the model is loaded with. The WellSky ingestion tool
+/// loads the same model with the same size, so Ollama keeps one copy loaded
+/// instead of reloading it each time you switch between the two apps.
+pub const CONTEXT_TOKENS: u32 = 32768;
+
 /// Builds the request body. Known names go in as hints so the model spells
 /// them the way WellSky does.
+///
+/// `think` is off: a thinking model such as qwen3 otherwise reasons for
+/// minutes before answering and the request times out.
 pub fn request_body(model: &str, transcript: &str, people: &[Person]) -> Value {
     let mut hints: Vec<&str> = people.iter().map(|p| p.name.as_str()).collect();
     hints.sort_unstable();
@@ -66,8 +74,9 @@ pub fn request_body(model: &str, transcript: &str, people: &[Person]) -> Value {
     json!({
         "model": model,
         "stream": false,
+        "think": false,
         "format": schema(),
-        "options": { "temperature": 0 },
+        "options": { "temperature": 0, "num_ctx": CONTEXT_TOKENS },
         "messages": [
             { "role": "system", "content": SYSTEM_PROMPT },
             { "role": "user", "content": user }
@@ -202,8 +211,10 @@ mod tests {
 
     #[test]
     fn request_includes_name_hints_and_schema() {
-        let body = request_body("llama3.2:3b", "called dana", &people());
+        let body = request_body("qwen3:4b", "called dana", &people());
         assert_eq!(body["stream"], false);
+        assert_eq!(body["think"], false);
+        assert_eq!(body["options"]["num_ctx"], CONTEXT_TOKENS);
         assert!(body["messages"][1]["content"]
             .as_str()
             .unwrap()

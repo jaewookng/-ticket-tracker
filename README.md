@@ -108,8 +108,9 @@ one manual install of a build signed with a new key.
 
 - **whisper.cpp** for voice memos: download `whisper-cli.exe` and a model such as
   `ggml-base.en.bin`, then set both paths in Settings → Voice memos.
-- **Ollama** for better memo reading: install Ollama, `ollama pull llama3.2:3b`,
-  then turn it on in Settings → Local AI.
+- **Ollama** for better memo reading: install Ollama, `ollama pull qwen3:4b`,
+  then turn it on in Settings → Local AI. It uses the same model and context
+  size (32k) as the WellSky ingestion tool, so the two share one loaded copy.
 - **Call recording** stays off until "My agency has approved recording" is
   ticked. Audio is deleted right after transcription; transcripts are deleted
   after 30 days (configurable).

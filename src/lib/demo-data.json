@@ -4686,7 +4686,7 @@
     "mic_device": "",
     "notifications_enabled": true,
     "ollama_enabled": false,
-    "ollama_model": "llama3.2:3b",
+    "ollama_model": "qwen3:4b",
     "ollama_url": "http://127.0.0.1:11434",
     "ptt_shortcut": "Ctrl+Alt+Space",
     "silence_stop_secs": 45,

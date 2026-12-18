@@ -67,7 +67,7 @@ impl Default for Settings {
             whisper_model_path: String::new(),
             ollama_enabled: false,
             ollama_url: "http://127.0.0.1:11434".into(),
-            ollama_model: "llama3.2:3b".into(),
+            ollama_model: "qwen3:4b".into(),
             ptt_shortcut: "Ctrl+Alt+Space".into(),
             type_shortcut: "Ctrl+Alt+Shift+Space".into(),
             agency_approved_recording: false,
