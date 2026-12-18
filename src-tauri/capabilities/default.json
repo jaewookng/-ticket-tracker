@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Windows of the ticket tracker. Only the app's own commands are allowed.",
+  "windows": ["main", "badge"],
+  "permissions": ["core:default", "core:window:allow-start-dragging"]
+}

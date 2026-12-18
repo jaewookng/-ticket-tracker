@@ -1,0 +1,4847 @@
+{
+  "board": {
+    "blocked": [
+      {
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T19:00:00Z",
+          "contact_name": "Dana Holt",
+          "contact_ref": null,
+          "id": 19,
+          "kind": "call_out",
+          "note": "Asked her to call back about 5 PM",
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "voice",
+          "ticket_id": 13,
+          "transcript": "Left Dana Holt a voicemail about Betty Shaw's 5 PM, check back in a bit."
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T19:00:00Z",
+          "id": 38,
+          "made_by": "rule",
+          "text": "Text Dana Holt",
+          "ticket_id": 13
+        },
+        "ticket": {
+          "cause_note": "Aisha Grant moved to cover Frank Dunn",
+          "caused_by": 12,
+          "client_name": "Betty Shaw",
+          "client_ref": "DEMO-CL-B",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:50:00Z",
+          "id": 13,
+          "opened_at": "2026-12-17T18:25:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T23:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Open shift: today 11 PM, Betty Shaw",
+          "waiting_on": "Dana Holt"
+        }
+      },
+      {
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T20:15:00Z",
+          "contact_name": "Dana Pruitt",
+          "contact_ref": null,
+          "id": 5,
+          "kind": "call_out",
+          "note": "Left voicemail about Friday 8 AM",
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "voice",
+          "ticket_id": 4,
+          "transcript": "Called Dana Pruitt about Mrs. Alder's Friday shift, left voicemail, try Omar next."
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T20:15:00Z",
+          "id": 9,
+          "made_by": "rule",
+          "text": "Text Dana Pruitt",
+          "ticket_id": 4
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Ruth Alder",
+          "client_ref": "DEMO-CL-10",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:45:00Z",
+          "id": 4,
+          "opened_at": "2026-12-17T20:00:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T14:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Call-off: Friday 8 AM, Ruth Alder",
+          "waiting_on": "Dana Pruitt"
+        }
+      },
+      {
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T20:30:00Z",
+          "contact_name": "Omar Fields",
+          "contact_ref": null,
+          "id": 7,
+          "kind": "text_out",
+          "note": "Asked if he can take Friday 9 to 1",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 6,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T21:00:00Z",
+          "id": 12,
+          "made_by": "rule",
+          "text": "Call Rosa Delgado if Omar Fields hasn't replied",
+          "ticket_id": 6
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Joan Pike",
+          "client_ref": "DEMO-CL-9",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T21:00:00Z",
+          "id": 6,
+          "opened_at": "2026-12-17T20:05:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T15:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Call-off: Friday 9 AM, Joan Pike",
+          "waiting_on": "Omar Fields"
+        }
+      },
+      {
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T20:25:00Z",
+          "contact_name": "Keisha Lamb",
+          "contact_ref": null,
+          "id": 6,
+          "kind": "call_out",
+          "note": "Checking with her family first",
+          "outcome": "will_call_back",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 5,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T22:30:00Z",
+          "id": 11,
+          "made_by": "rule",
+          "text": "Call Keisha Lamb back",
+          "ticket_id": 5
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Ed Marsh",
+          "client_ref": "DEMO-CL-8",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T22:30:00Z",
+          "id": 5,
+          "opened_at": "2026-12-17T19:10:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-20T04:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Open shift: Saturday overnight, Ed Marsh",
+          "waiting_on": "Keisha Lamb"
+        }
+      }
+    ],
+    "overdue": [
+      {
+        "column": "overdue",
+        "last_event": {
+          "at": "2026-12-17T20:08:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 25,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T20:08:00Z",
+          "id": 55,
+          "made_by": "rule",
+          "text": "Text Sam Whitaker",
+          "ticket_id": 14
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Carol Webb",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:38:00Z",
+          "id": 14,
+          "opened_at": "2026-12-17T17:35:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-24T13:00:00Z",
+          "status": "blocked",
+          "ticket_type": "schedule_change",
+          "title": "Double coverage Dec 24 to 27, Carol Webb",
+          "waiting_on": "Sam Whitaker"
+        }
+      },
+      {
+        "column": "overdue",
+        "last_event": {
+          "at": "2026-12-17T19:50:00Z",
+          "contact_name": "Priya Nair",
+          "contact_ref": null,
+          "id": 1,
+          "kind": "text_out",
+          "note": "Asked for her mileage log from last week",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 1,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T20:20:00Z",
+          "id": 1,
+          "made_by": "rule",
+          "text": "Follow up with Priya Nair",
+          "ticket_id": 1
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Mae Ito",
+          "client_ref": "DEMO-CL-7",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:20:00Z",
+          "id": 1,
+          "opened_at": "2026-12-17T18:40:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": null,
+          "status": "blocked",
+          "ticket_type": "caregiver_issue",
+          "title": "Mileage question from Priya Nair",
+          "waiting_on": "Priya Nair"
+        }
+      }
+    ],
+    "ready": [
+      {
+        "column": "ready",
+        "last_event": {
+          "at": "2026-12-17T20:20:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 4,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "no_answer",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 2,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T20:20:00Z",
+          "id": 4,
+          "made_by": "rule",
+          "text": "Widen the search",
+          "ticket_id": 2
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Vik Basu",
+          "client_ref": "DEMO-CL-8",
+          "closed_at": null,
+          "flagged": true,
+          "follow_up_at": null,
+          "id": 2,
+          "opened_at": "2026-12-17T19:25:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T22:00:00Z",
+          "status": "ready",
+          "ticket_type": "call_off",
+          "title": "Call-off: today 4 PM, Vik Basu",
+          "waiting_on": null
+        }
+      },
+      {
+        "column": "ready",
+        "last_event": null,
+        "next_step": null,
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Walter Kim",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 17,
+          "opened_at": "2026-12-17T19:25:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T13:20:00Z",
+          "status": "open",
+          "ticket_type": "client_pause",
+          "title": "Family away Dec 18 to 27, Walter Kim",
+          "waiting_on": null
+        }
+      },
+      {
+        "column": "ready",
+        "last_event": null,
+        "next_step": null,
+        "ticket": {
+          "cause_note": "Keisha Lamb moved to cover Carol Webb",
+          "caused_by": 14,
+          "client_name": "Ann Lowe",
+          "client_ref": "DEMO-CL-AL",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 15,
+          "opened_at": "2026-12-17T18:20:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-26T13:00:00Z",
+          "status": "open",
+          "ticket_type": "call_off",
+          "title": "Open shift: Sat 1 PM, Ann Lowe",
+          "waiting_on": null
+        }
+      },
+      {
+        "column": "ready",
+        "last_event": null,
+        "next_step": null,
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Nora Quinn",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 16,
+          "opened_at": "2026-12-17T18:40:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-26T13:00:00Z",
+          "status": "open",
+          "ticket_type": "client_pause",
+          "title": "No care Sat Dec 26, Nora Quinn",
+          "waiting_on": null
+        }
+      },
+      {
+        "column": "ready",
+        "last_event": null,
+        "next_step": {
+          "done_at": null,
+          "due_at": null,
+          "id": 7,
+          "made_by": "user",
+          "text": "Match a caregiver for Mon/Wed/Fri mornings",
+          "ticket_id": 3
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Harold Greene",
+          "client_ref": "DEMO-CL-13",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 3,
+          "opened_at": "2026-12-17T20:10:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-21T15:00:00Z",
+          "status": "open",
+          "ticket_type": "new_client",
+          "title": "New client start: Harold Greene, Monday",
+          "waiting_on": null
+        }
+      }
+    ],
+    "working": [
+      {
+        "column": "working",
+        "last_event": {
+          "at": "2026-12-17T19:45:00Z",
+          "contact_name": null,
+          "contact_ref": null,
+          "id": 10,
+          "kind": "note",
+          "note": "Daughter wants a call before 5 about the new aide",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 8,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T23:00:00Z",
+          "id": 17,
+          "made_by": "rule",
+          "text": "Follow up: Daughter wants a call before 5 about the new aide",
+          "ticket_id": 8
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Ted Brooks",
+          "client_ref": "DEMO-CL-10",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T23:00:00Z",
+          "id": 8,
+          "opened_at": "2026-12-17T19:40:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": null,
+          "status": "working",
+          "ticket_type": "client_issue",
+          "title": "Ted Brooks' daughter wants a call",
+          "waiting_on": null
+        }
+      },
+      {
+        "column": "working",
+        "last_event": {
+          "at": "2026-12-17T20:00:00Z",
+          "contact_name": "Rosa Delgado",
+          "contact_ref": null,
+          "id": 13,
+          "kind": "call_out",
+          "note": "Can do 7 to 11",
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 10,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T20:00:00Z",
+          "id": 22,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 10
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Lou Grant",
+          "client_ref": "DEMO-CL-9",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 10,
+          "opened_at": "2026-12-17T19:05:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T13:00:00Z",
+          "status": "working",
+          "ticket_type": "call_off",
+          "title": "Call-off: tomorrow 7 AM, Lou Grant",
+          "waiting_on": null
+        }
+      },
+      {
+        "column": "working",
+        "last_event": {
+          "at": "2026-12-17T20:28:00Z",
+          "contact_name": "Rosa Delgado",
+          "contact_ref": null,
+          "id": 9,
+          "kind": "shift_change",
+          "note": "Moved Mon/Wed 9 to 1 to Tue/Thu 9 to 1, same caregiver",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 7,
+          "transcript": null
+        },
+        "next_step": {
+          "done_at": null,
+          "due_at": "2026-12-17T20:28:00Z",
+          "id": 14,
+          "made_by": "rule",
+          "text": "Notify the client",
+          "ticket_id": 7
+        },
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Mae Ito",
+          "client_ref": "DEMO-CL-7",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 7,
+          "opened_at": "2026-12-17T17:20:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-21T16:00:00Z",
+          "status": "working",
+          "ticket_type": "schedule_change",
+          "title": "Schedule change: Mae Ito to Tue/Thu",
+          "waiting_on": null
+        }
+      }
+    ]
+  },
+  "cascade_template": [
+    [
+      "cover",
+      "Find coverage"
+    ],
+    [
+      "tell_client",
+      "Alert the family"
+    ],
+    [
+      "wellsky",
+      "Update the shift in WellSky"
+    ],
+    [
+      "close",
+      "Close the ticket"
+    ]
+  ],
+  "closed_today": [
+    {
+      "cause_note": "Tomas Reyes moved to cover Gloria Chen",
+      "caused_by": 11,
+      "client_name": "Frank Dunn",
+      "client_ref": "DEMO-CL-F",
+      "closed_at": "2026-12-17T18:30:00Z",
+      "flagged": false,
+      "follow_up_at": null,
+      "id": 12,
+      "opened_at": "2026-12-17T17:35:00Z",
+      "outcome_note": "Covered by Aisha Grant",
+      "priority": 1,
+      "shift_ref": null,
+      "shift_start": "2026-12-17T21:00:00Z",
+      "status": "resolved",
+      "ticket_type": "call_off",
+      "title": "Open shift: today 9 PM, Frank Dunn",
+      "waiting_on": null
+    },
+    {
+      "cause_note": null,
+      "caused_by": null,
+      "client_name": "Gloria Chen",
+      "client_ref": "DEMO-CL-G",
+      "closed_at": "2026-12-17T17:40:00Z",
+      "flagged": false,
+      "follow_up_at": null,
+      "id": 11,
+      "opened_at": "2026-12-17T17:00:00Z",
+      "outcome_note": "Covered by Tomas Reyes",
+      "priority": 1,
+      "shift_ref": null,
+      "shift_start": "2026-12-17T21:00:00Z",
+      "status": "resolved",
+      "ticket_type": "call_off",
+      "title": "Call-off: today 3 PM, Gloria Chen",
+      "waiting_on": null
+    },
+    {
+      "cause_note": null,
+      "caused_by": null,
+      "client_name": "Ruth Alder",
+      "client_ref": "DEMO-CL-10",
+      "closed_at": "2026-12-17T15:40:00Z",
+      "flagged": false,
+      "follow_up_at": null,
+      "id": 9,
+      "opened_at": "2026-12-17T15:10:00Z",
+      "outcome_note": "Covered by Omar Fields",
+      "priority": 0,
+      "shift_ref": null,
+      "shift_start": "2026-12-17T16:00:00Z",
+      "status": "resolved",
+      "ticket_type": "call_off",
+      "title": "Call-off: today 10 AM, Ruth Alder",
+      "waiting_on": null
+    }
+  ],
+  "details": {
+    "1": {
+      "candidates": [],
+      "events": [
+        {
+          "at": "2026-12-17T19:50:00Z",
+          "contact_name": "Priya Nair",
+          "contact_ref": null,
+          "id": 1,
+          "kind": "text_out",
+          "note": "Asked for her mileage log from last week",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 1,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": "2026-12-17T19:00:00Z",
+          "id": 1,
+          "key": "hear",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Hear the caregiver out",
+          "ticket_id": 1
+        },
+        {
+          "done_at": null,
+          "id": 2,
+          "key": "check_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Check in with the client",
+          "ticket_id": 1
+        },
+        {
+          "done_at": null,
+          "id": 3,
+          "key": "decide",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Decide what happens next",
+          "ticket_id": 1
+        },
+        {
+          "done_at": null,
+          "id": 4,
+          "key": "write_up",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Write up a note",
+          "ticket_id": 1
+        },
+        {
+          "done_at": null,
+          "id": 5,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 1
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:20:00Z",
+          "id": 1,
+          "made_by": "rule",
+          "text": "Follow up with Priya Nair",
+          "ticket_id": 1
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Mae Ito",
+        "client_ref": "DEMO-CL-7",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T20:20:00Z",
+        "id": 1,
+        "opened_at": "2026-12-17T18:40:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": null,
+        "status": "blocked",
+        "ticket_type": "caregiver_issue",
+        "title": "Mileage question from Priya Nair",
+        "waiting_on": "Priya Nair"
+      }
+    },
+    "10": {
+      "candidates": [
+        {
+          "caregiver_name": "Keisha Lamb",
+          "caregiver_ref": "DEMO-CG-110",
+          "id": 11,
+          "phone": "(512) 555-0121",
+          "rank": 1,
+          "status": "declined",
+          "ticket_id": 10
+        },
+        {
+          "caregiver_name": "Rosa Delgado",
+          "caregiver_ref": "DEMO-CG-121",
+          "id": 12,
+          "phone": "(512) 555-0129",
+          "rank": 2,
+          "status": "accepted",
+          "ticket_id": 10
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T20:00:00Z",
+          "contact_name": "Rosa Delgado",
+          "contact_ref": null,
+          "id": 13,
+          "kind": "call_out",
+          "note": "Can do 7 to 11",
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 10,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T19:20:00Z",
+          "contact_name": "Keisha Lamb",
+          "contact_ref": null,
+          "id": 12,
+          "kind": "call_out",
+          "note": "Has her own appointment",
+          "outcome": "reached_no",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 10,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": "2026-12-17T20:00:00Z",
+          "id": 47,
+          "key": "cover",
+          "note": "Rosa Delgado said yes",
+          "position": 0,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 10
+        },
+        {
+          "done_at": "2026-12-17T20:15:00Z",
+          "id": 48,
+          "key": "tell_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 10
+        },
+        {
+          "done_at": null,
+          "id": 49,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 10
+        },
+        {
+          "done_at": null,
+          "id": 50,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 10
+        },
+        {
+          "done_at": null,
+          "id": 51,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 10
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:00:00Z",
+          "id": 22,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 10
+        },
+        {
+          "done_at": null,
+          "due_at": null,
+          "id": 24,
+          "made_by": "rule",
+          "text": "Close the ticket",
+          "ticket_id": 10
+        },
+        {
+          "done_at": "2026-12-17T20:00:00Z",
+          "due_at": "2026-12-17T19:20:00Z",
+          "id": 21,
+          "made_by": "rule",
+          "text": "Call Rosa Delgado",
+          "ticket_id": 10
+        },
+        {
+          "done_at": "2026-12-17T20:15:00Z",
+          "due_at": "2026-12-17T20:00:00Z",
+          "id": 23,
+          "made_by": "rule",
+          "text": "Confirm with the client",
+          "ticket_id": 10
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Lou Grant",
+        "client_ref": "DEMO-CL-9",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 10,
+        "opened_at": "2026-12-17T19:05:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-18T13:00:00Z",
+        "status": "working",
+        "ticket_type": "call_off",
+        "title": "Call-off: tomorrow 7 AM, Lou Grant",
+        "waiting_on": null
+      }
+    },
+    "11": {
+      "candidates": [
+        {
+          "caregiver_name": "Nina Park",
+          "caregiver_ref": "DEMO-CG-90",
+          "id": 13,
+          "phone": "(512) 555-0119",
+          "rank": 1,
+          "status": "declined",
+          "ticket_id": 11
+        },
+        {
+          "caregiver_name": "Owen Lee",
+          "caregiver_ref": "DEMO-CG-81",
+          "id": 14,
+          "phone": "(512) 555-0125",
+          "rank": 2,
+          "status": "declined",
+          "ticket_id": 11
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T17:35:00Z",
+          "contact_name": "Tomas Reyes",
+          "contact_ref": "DEMO-CG-T",
+          "id": 16,
+          "kind": "shift_change",
+          "note": "Tomas Reyes moves over from Frank Dunn's shift. Gloria needs someone she knows",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 11,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T17:20:00Z",
+          "contact_name": "Owen Lee",
+          "contact_ref": null,
+          "id": 15,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "reached_no",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 11,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T17:10:00Z",
+          "contact_name": "Nina Park",
+          "contact_ref": null,
+          "id": 14,
+          "kind": "call_out",
+          "note": "Out of town",
+          "outcome": "reached_no",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 11,
+          "transcript": null
+        }
+      ],
+      "links": [
+        {
+          "from_client": "Gloria Chen",
+          "from_step": 61,
+          "from_text": "Ask Tomas Reyes from Frank Dunn",
+          "from_ticket": 11,
+          "to_client": "Frank Dunn",
+          "to_step": 57,
+          "to_text": "Find coverage",
+          "to_ticket": 12
+        }
+      ],
+      "plan": [
+        {
+          "done_at": "2026-12-17T17:35:00Z",
+          "id": 61,
+          "key": "x1",
+          "note": "From Frank Dunn: Gloria needs someone she knows",
+          "position": 0,
+          "skipped": false,
+          "text": "Ask Tomas Reyes from Frank Dunn",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:35:00Z",
+          "id": 52,
+          "key": "cover",
+          "note": "Tomas Reyes is covering",
+          "position": 1,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "id": 53,
+          "key": "tell_client",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "id": 54,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "id": 55,
+          "key": "wellsky",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:40:00Z",
+          "id": 56,
+          "key": "close",
+          "note": null,
+          "position": 5,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 11
+        }
+      ],
+      "related": [
+        {
+          "cause_note": "Tomas Reyes moved to cover Gloria Chen",
+          "caused_by": 11,
+          "client_name": "Frank Dunn",
+          "client_ref": "DEMO-CL-F",
+          "closed_at": "2026-12-17T18:30:00Z",
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 12,
+          "opened_at": "2026-12-17T17:35:00Z",
+          "outcome_note": "Covered by Aisha Grant",
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T21:00:00Z",
+          "status": "resolved",
+          "ticket_type": "call_off",
+          "title": "Open shift: today 9 PM, Frank Dunn",
+          "waiting_on": null
+        }
+      ],
+      "steps": [
+        {
+          "done_at": "2026-12-17T17:20:00Z",
+          "due_at": "2026-12-17T17:10:00Z",
+          "id": 25,
+          "made_by": "rule",
+          "text": "Call Owen Lee",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:35:00Z",
+          "due_at": "2026-12-17T17:20:00Z",
+          "id": 26,
+          "made_by": "rule",
+          "text": "Widen the search",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:35:00Z",
+          "due_at": "2026-12-17T17:20:00Z",
+          "id": 27,
+          "made_by": "rule",
+          "text": "Tell the client",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:35:00Z",
+          "due_at": "2026-12-17T17:20:00Z",
+          "id": 28,
+          "made_by": "rule",
+          "text": "Escalate to on-call",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "due_at": "2026-12-17T17:35:00Z",
+          "id": 29,
+          "made_by": "rule",
+          "text": "Notify the client",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "due_at": "2026-12-17T17:35:00Z",
+          "id": 30,
+          "made_by": "rule",
+          "text": "Notify the caregiver",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "due_at": null,
+          "id": 31,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 11
+        },
+        {
+          "done_at": "2026-12-17T17:39:00Z",
+          "due_at": null,
+          "id": 32,
+          "made_by": "rule",
+          "text": "Fill Frank Dunn's shift (new ticket)",
+          "ticket_id": 11
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Gloria Chen",
+        "client_ref": "DEMO-CL-G",
+        "closed_at": "2026-12-17T17:40:00Z",
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 11,
+        "opened_at": "2026-12-17T17:00:00Z",
+        "outcome_note": "Covered by Tomas Reyes",
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-17T21:00:00Z",
+        "status": "resolved",
+        "ticket_type": "call_off",
+        "title": "Call-off: today 3 PM, Gloria Chen",
+        "waiting_on": null
+      }
+    },
+    "12": {
+      "candidates": [],
+      "events": [
+        {
+          "at": "2026-12-17T18:25:00Z",
+          "contact_name": "Aisha Grant",
+          "contact_ref": "DEMO-CG-A",
+          "id": 18,
+          "kind": "shift_change",
+          "note": "Aisha Grant moves over from Betty Shaw's shift",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 12,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T17:50:00Z",
+          "contact_name": "Joy Kim",
+          "contact_ref": null,
+          "id": 17,
+          "kind": "call_out",
+          "note": "Already on a double",
+          "outcome": "reached_no",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 12,
+          "transcript": null
+        }
+      ],
+      "links": [
+        {
+          "from_client": "Gloria Chen",
+          "from_step": 61,
+          "from_text": "Ask Tomas Reyes from Frank Dunn",
+          "from_ticket": 11,
+          "to_client": "Frank Dunn",
+          "to_step": 57,
+          "to_text": "Find coverage",
+          "to_ticket": 12
+        },
+        {
+          "from_client": "Frank Dunn",
+          "from_step": 66,
+          "from_text": "Ask Aisha Grant from Betty Shaw",
+          "from_ticket": 12,
+          "to_client": "Betty Shaw",
+          "to_step": 62,
+          "to_text": "Find coverage",
+          "to_ticket": 13
+        }
+      ],
+      "plan": [
+        {
+          "done_at": "2026-12-17T18:25:00Z",
+          "id": 66,
+          "key": "x1",
+          "note": "Moving over from Betty Shaw",
+          "position": 0,
+          "skipped": false,
+          "text": "Ask Aisha Grant from Betty Shaw",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:25:00Z",
+          "id": 57,
+          "key": "cover",
+          "note": "Aisha Grant is covering",
+          "position": 1,
+          "skipped": false,
+          "text": "Find coverage",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:29:00Z",
+          "id": 58,
+          "key": "tell_client",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:29:00Z",
+          "id": 59,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:30:00Z",
+          "id": 60,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 12
+        }
+      ],
+      "related": [
+        {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Gloria Chen",
+          "client_ref": "DEMO-CL-G",
+          "closed_at": "2026-12-17T17:40:00Z",
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 11,
+          "opened_at": "2026-12-17T17:00:00Z",
+          "outcome_note": "Covered by Tomas Reyes",
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T21:00:00Z",
+          "status": "resolved",
+          "ticket_type": "call_off",
+          "title": "Call-off: today 3 PM, Gloria Chen",
+          "waiting_on": null
+        },
+        {
+          "cause_note": "Aisha Grant moved to cover Frank Dunn",
+          "caused_by": 12,
+          "client_name": "Betty Shaw",
+          "client_ref": "DEMO-CL-B",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:50:00Z",
+          "id": 13,
+          "opened_at": "2026-12-17T18:25:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T23:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Open shift: today 11 PM, Betty Shaw",
+          "waiting_on": "Dana Holt"
+        }
+      ],
+      "steps": [
+        {
+          "done_at": "2026-12-17T18:25:00Z",
+          "due_at": "2026-12-17T17:50:00Z",
+          "id": 33,
+          "made_by": "rule",
+          "text": "Find another caregiver",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:29:00Z",
+          "due_at": "2026-12-17T18:25:00Z",
+          "id": 34,
+          "made_by": "rule",
+          "text": "Notify the client",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:29:00Z",
+          "due_at": "2026-12-17T18:25:00Z",
+          "id": 35,
+          "made_by": "rule",
+          "text": "Notify the caregiver",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:29:00Z",
+          "due_at": null,
+          "id": 36,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 12
+        },
+        {
+          "done_at": "2026-12-17T18:29:00Z",
+          "due_at": null,
+          "id": 37,
+          "made_by": "rule",
+          "text": "Fill Betty Shaw's shift (new ticket)",
+          "ticket_id": 12
+        }
+      ],
+      "ticket": {
+        "cause_note": "Tomas Reyes moved to cover Gloria Chen",
+        "caused_by": 11,
+        "client_name": "Frank Dunn",
+        "client_ref": "DEMO-CL-F",
+        "closed_at": "2026-12-17T18:30:00Z",
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 12,
+        "opened_at": "2026-12-17T17:35:00Z",
+        "outcome_note": "Covered by Aisha Grant",
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-17T21:00:00Z",
+        "status": "resolved",
+        "ticket_type": "call_off",
+        "title": "Open shift: today 9 PM, Frank Dunn",
+        "waiting_on": null
+      }
+    },
+    "13": {
+      "candidates": [],
+      "events": [
+        {
+          "at": "2026-12-17T19:00:00Z",
+          "contact_name": "Dana Holt",
+          "contact_ref": null,
+          "id": 19,
+          "kind": "call_out",
+          "note": "Asked her to call back about 5 PM",
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "voice",
+          "ticket_id": 13,
+          "transcript": "Left Dana Holt a voicemail about Betty Shaw's 5 PM, check back in a bit."
+        }
+      ],
+      "links": [
+        {
+          "from_client": "Frank Dunn",
+          "from_step": 66,
+          "from_text": "Ask Aisha Grant from Betty Shaw",
+          "from_ticket": 12,
+          "to_client": "Betty Shaw",
+          "to_step": 62,
+          "to_text": "Find coverage",
+          "to_ticket": 13
+        }
+      ],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 62,
+          "key": "cover",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Find coverage",
+          "ticket_id": 13
+        },
+        {
+          "done_at": null,
+          "id": 63,
+          "key": "tell_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 13
+        },
+        {
+          "done_at": null,
+          "id": 64,
+          "key": "wellsky",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 13
+        },
+        {
+          "done_at": null,
+          "id": 65,
+          "key": "close",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 13
+        }
+      ],
+      "related": [
+        {
+          "cause_note": "Tomas Reyes moved to cover Gloria Chen",
+          "caused_by": 11,
+          "client_name": "Frank Dunn",
+          "client_ref": "DEMO-CL-F",
+          "closed_at": "2026-12-17T18:30:00Z",
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 12,
+          "opened_at": "2026-12-17T17:35:00Z",
+          "outcome_note": "Covered by Aisha Grant",
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T21:00:00Z",
+          "status": "resolved",
+          "ticket_type": "call_off",
+          "title": "Open shift: today 9 PM, Frank Dunn",
+          "waiting_on": null
+        }
+      ],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T19:00:00Z",
+          "id": 38,
+          "made_by": "rule",
+          "text": "Text Dana Holt",
+          "ticket_id": 13
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:50:00Z",
+          "id": 39,
+          "made_by": "rule",
+          "text": "Try Dana Holt again",
+          "ticket_id": 13
+        }
+      ],
+      "ticket": {
+        "cause_note": "Aisha Grant moved to cover Frank Dunn",
+        "caused_by": 12,
+        "client_name": "Betty Shaw",
+        "client_ref": "DEMO-CL-B",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T20:50:00Z",
+        "id": 13,
+        "opened_at": "2026-12-17T18:25:00Z",
+        "outcome_note": null,
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-17T23:00:00Z",
+        "status": "blocked",
+        "ticket_type": "call_off",
+        "title": "Open shift: today 11 PM, Betty Shaw",
+        "waiting_on": "Dana Holt"
+      }
+    },
+    "14": {
+      "candidates": [],
+      "events": [
+        {
+          "at": "2026-12-17T20:08:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 25,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T20:00:00Z",
+          "contact_name": "Omar Fields",
+          "contact_ref": null,
+          "id": 24,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T19:45:00Z",
+          "contact_name": "Tasha Reed",
+          "contact_ref": null,
+          "id": 23,
+          "kind": "call_out",
+          "note": "Dec 27 day and night",
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T19:05:00Z",
+          "contact_name": "Dana Pruitt",
+          "contact_ref": null,
+          "id": 22,
+          "kind": "call_out",
+          "note": "Dec 26 night",
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T18:20:00Z",
+          "contact_name": "Keisha Lamb",
+          "contact_ref": "DEMO-CG-K",
+          "id": 21,
+          "kind": "shift_change",
+          "note": "Keisha Lamb moves over from Ann Lowe's shift. Dec 26 day",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T18:00:00Z",
+          "contact_name": "Maria Ortiz",
+          "contact_ref": null,
+          "id": 20,
+          "kind": "call_out",
+          "note": "Dec 25 day and night",
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        }
+      ],
+      "links": [
+        {
+          "from_client": "Carol Webb",
+          "from_step": 73,
+          "from_text": "Call Keisha Lamb",
+          "from_ticket": 14,
+          "to_client": "Ann Lowe",
+          "to_step": 74,
+          "to_text": "Find coverage",
+          "to_ticket": 15
+        },
+        {
+          "from_client": "Nora Quinn",
+          "from_step": 83,
+          "from_text": "Offer Dana Pruitt other shifts",
+          "from_ticket": 16,
+          "to_client": "Carol Webb",
+          "to_step": 82,
+          "to_text": "Ask Dana Pruitt to take a shift",
+          "to_ticket": 14
+        },
+        {
+          "from_client": "Walter Kim",
+          "from_step": 91,
+          "from_text": "Offer Tasha Reed other shifts",
+          "from_ticket": 17,
+          "to_client": "Carol Webb",
+          "to_step": 90,
+          "to_text": "Ask Tasha Reed to take a shift",
+          "to_ticket": 14
+        }
+      ],
+      "plan": [
+        {
+          "done_at": "2026-12-17T17:45:00Z",
+          "id": 67,
+          "key": "new_time",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Confirm the hours with the family",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T18:00:00Z",
+          "id": 72,
+          "key": "x1",
+          "note": "Dec 25 day and night",
+          "position": 1,
+          "skipped": false,
+          "text": "Call Maria Ortiz",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T18:20:00Z",
+          "id": 73,
+          "key": "x2",
+          "note": "From Ann Lowe: Dec 26 day",
+          "position": 2,
+          "skipped": false,
+          "text": "Call Keisha Lamb",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:05:00Z",
+          "id": 82,
+          "key": "x3",
+          "note": "Dec 26 night",
+          "position": 3,
+          "skipped": false,
+          "text": "Ask Dana Pruitt to take a shift",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:45:00Z",
+          "id": 90,
+          "key": "x4",
+          "note": "Dec 27 day and night",
+          "position": 4,
+          "skipped": false,
+          "text": "Ask Tasha Reed to take a shift",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "id": 92,
+          "key": "x5",
+          "note": "Left a voicemail",
+          "position": 5,
+          "skipped": true,
+          "text": "Call Omar Fields",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "id": 93,
+          "key": "x6",
+          "note": "Left a voicemail",
+          "position": 6,
+          "skipped": true,
+          "text": "Call Sam Whitaker",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "id": 68,
+          "key": "cover",
+          "note": null,
+          "position": 7,
+          "skipped": true,
+          "text": "Find caregivers for every shift",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "id": 69,
+          "key": "tell_client",
+          "note": null,
+          "position": 8,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "id": 70,
+          "key": "wellsky",
+          "note": null,
+          "position": 9,
+          "skipped": false,
+          "text": "Update the shifts in WellSky",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "id": 71,
+          "key": "close",
+          "note": null,
+          "position": 10,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 14
+        }
+      ],
+      "related": [
+        {
+          "cause_note": "Keisha Lamb moved to cover Carol Webb",
+          "caused_by": 14,
+          "client_name": "Ann Lowe",
+          "client_ref": "DEMO-CL-AL",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 15,
+          "opened_at": "2026-12-17T18:20:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-26T13:00:00Z",
+          "status": "open",
+          "ticket_type": "call_off",
+          "title": "Open shift: Sat 1 PM, Ann Lowe",
+          "waiting_on": null
+        }
+      ],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:08:00Z",
+          "id": 55,
+          "made_by": "rule",
+          "text": "Text Sam Whitaker",
+          "ticket_id": 14
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:38:00Z",
+          "id": 56,
+          "made_by": "rule",
+          "text": "Try Sam Whitaker again",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T18:20:00Z",
+          "due_at": "2026-12-17T18:00:00Z",
+          "id": 40,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T18:20:00Z",
+          "due_at": "2026-12-17T18:00:00Z",
+          "id": 41,
+          "made_by": "rule",
+          "text": "Confirm with the client",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:05:00Z",
+          "due_at": "2026-12-17T18:20:00Z",
+          "id": 43,
+          "made_by": "rule",
+          "text": "Notify the client",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:05:00Z",
+          "due_at": "2026-12-17T18:20:00Z",
+          "id": 44,
+          "made_by": "rule",
+          "text": "Notify the caregiver",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:45:00Z",
+          "due_at": "2026-12-17T19:05:00Z",
+          "id": 47,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:45:00Z",
+          "due_at": "2026-12-17T19:05:00Z",
+          "id": 48,
+          "made_by": "rule",
+          "text": "Confirm with the client",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T20:00:00Z",
+          "due_at": "2026-12-17T19:45:00Z",
+          "id": 50,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T20:00:00Z",
+          "due_at": "2026-12-17T19:45:00Z",
+          "id": 51,
+          "made_by": "rule",
+          "text": "Confirm with the client",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T20:08:00Z",
+          "due_at": "2026-12-17T20:00:00Z",
+          "id": 53,
+          "made_by": "rule",
+          "text": "Text Omar Fields",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T20:08:00Z",
+          "due_at": "2026-12-17T20:30:00Z",
+          "id": 54,
+          "made_by": "rule",
+          "text": "Try Omar Fields again",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T18:20:00Z",
+          "due_at": null,
+          "id": 42,
+          "made_by": "rule",
+          "text": "Close the ticket",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:05:00Z",
+          "due_at": null,
+          "id": 45,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:05:00Z",
+          "due_at": null,
+          "id": 46,
+          "made_by": "rule",
+          "text": "Fill Ann Lowe's shift (new ticket)",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T19:45:00Z",
+          "due_at": null,
+          "id": 49,
+          "made_by": "rule",
+          "text": "Close the ticket",
+          "ticket_id": 14
+        },
+        {
+          "done_at": "2026-12-17T20:00:00Z",
+          "due_at": null,
+          "id": 52,
+          "made_by": "rule",
+          "text": "Close the ticket",
+          "ticket_id": 14
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Carol Webb",
+        "client_ref": "DEMO-CL-50",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T20:38:00Z",
+        "id": 14,
+        "opened_at": "2026-12-17T17:35:00Z",
+        "outcome_note": null,
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-24T13:00:00Z",
+        "status": "blocked",
+        "ticket_type": "schedule_change",
+        "title": "Double coverage Dec 24 to 27, Carol Webb",
+        "waiting_on": "Sam Whitaker"
+      }
+    },
+    "15": {
+      "candidates": [],
+      "events": [],
+      "links": [
+        {
+          "from_client": "Carol Webb",
+          "from_step": 73,
+          "from_text": "Call Keisha Lamb",
+          "from_ticket": 14,
+          "to_client": "Ann Lowe",
+          "to_step": 74,
+          "to_text": "Find coverage",
+          "to_ticket": 15
+        }
+      ],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 74,
+          "key": "cover",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Find coverage",
+          "ticket_id": 15
+        },
+        {
+          "done_at": null,
+          "id": 75,
+          "key": "tell_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 15
+        },
+        {
+          "done_at": null,
+          "id": 76,
+          "key": "wellsky",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 15
+        },
+        {
+          "done_at": null,
+          "id": 77,
+          "key": "close",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 15
+        }
+      ],
+      "related": [
+        {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Carol Webb",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:38:00Z",
+          "id": 14,
+          "opened_at": "2026-12-17T17:35:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-24T13:00:00Z",
+          "status": "blocked",
+          "ticket_type": "schedule_change",
+          "title": "Double coverage Dec 24 to 27, Carol Webb",
+          "waiting_on": "Sam Whitaker"
+        }
+      ],
+      "steps": [],
+      "ticket": {
+        "cause_note": "Keisha Lamb moved to cover Carol Webb",
+        "caused_by": 14,
+        "client_name": "Ann Lowe",
+        "client_ref": "DEMO-CL-AL",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 15,
+        "opened_at": "2026-12-17T18:20:00Z",
+        "outcome_note": null,
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-26T13:00:00Z",
+        "status": "open",
+        "ticket_type": "call_off",
+        "title": "Open shift: Sat 1 PM, Ann Lowe",
+        "waiting_on": null
+      }
+    },
+    "16": {
+      "candidates": [],
+      "events": [],
+      "links": [
+        {
+          "from_client": "Nora Quinn",
+          "from_step": 83,
+          "from_text": "Offer Dana Pruitt other shifts",
+          "from_ticket": 16,
+          "to_client": "Carol Webb",
+          "to_step": 82,
+          "to_text": "Ask Dana Pruitt to take a shift",
+          "to_ticket": 14
+        }
+      ],
+      "plan": [
+        {
+          "done_at": "2026-12-17T18:42:00Z",
+          "id": 78,
+          "key": "confirm",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Confirm with the family",
+          "ticket_id": 16
+        },
+        {
+          "done_at": "2026-12-17T18:50:00Z",
+          "id": 79,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Tell the caregiver",
+          "ticket_id": 16
+        },
+        {
+          "done_at": "2026-12-17T18:55:00Z",
+          "id": 83,
+          "key": "x1",
+          "note": "Asking about 1 other case",
+          "position": 2,
+          "skipped": false,
+          "text": "Offer Dana Pruitt other shifts",
+          "ticket_id": 16
+        },
+        {
+          "done_at": null,
+          "id": 80,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shifts in WellSky",
+          "ticket_id": 16
+        },
+        {
+          "done_at": null,
+          "id": 81,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 16
+        }
+      ],
+      "related": [],
+      "steps": [],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Nora Quinn",
+        "client_ref": "DEMO-CL-50",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 16,
+        "opened_at": "2026-12-17T18:40:00Z",
+        "outcome_note": null,
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-26T13:00:00Z",
+        "status": "open",
+        "ticket_type": "client_pause",
+        "title": "No care Sat Dec 26, Nora Quinn",
+        "waiting_on": null
+      }
+    },
+    "17": {
+      "candidates": [],
+      "events": [],
+      "links": [
+        {
+          "from_client": "Walter Kim",
+          "from_step": 91,
+          "from_text": "Offer Tasha Reed other shifts",
+          "from_ticket": 17,
+          "to_client": "Ruth Alder",
+          "to_step": 88,
+          "to_text": "Ask Tasha Reed to take a shift",
+          "to_ticket": 4
+        },
+        {
+          "from_client": "Walter Kim",
+          "from_step": 91,
+          "from_text": "Offer Tasha Reed other shifts",
+          "from_ticket": 17,
+          "to_client": "Ed Marsh",
+          "to_step": 89,
+          "to_text": "Ask Tasha Reed to take a shift",
+          "to_ticket": 5
+        },
+        {
+          "from_client": "Walter Kim",
+          "from_step": 91,
+          "from_text": "Offer Tasha Reed other shifts",
+          "from_ticket": 17,
+          "to_client": "Carol Webb",
+          "to_step": 90,
+          "to_text": "Ask Tasha Reed to take a shift",
+          "to_ticket": 14
+        }
+      ],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 84,
+          "key": "confirm",
+          "note": null,
+          "position": 0,
+          "skipped": true,
+          "text": "Confirm with the family",
+          "ticket_id": 17
+        },
+        {
+          "done_at": "2026-12-17T19:28:00Z",
+          "id": 85,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Tell the caregiver",
+          "ticket_id": 17
+        },
+        {
+          "done_at": "2026-12-17T19:30:00Z",
+          "id": 91,
+          "key": "x1",
+          "note": "Asking about 3 other cases",
+          "position": 2,
+          "skipped": false,
+          "text": "Offer Tasha Reed other shifts",
+          "ticket_id": 17
+        },
+        {
+          "done_at": null,
+          "id": 86,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shifts in WellSky",
+          "ticket_id": 17
+        },
+        {
+          "done_at": null,
+          "id": 87,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 17
+        }
+      ],
+      "related": [],
+      "steps": [],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Walter Kim",
+        "client_ref": "DEMO-CL-50",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 17,
+        "opened_at": "2026-12-17T19:25:00Z",
+        "outcome_note": null,
+        "priority": 1,
+        "shift_ref": null,
+        "shift_start": "2026-12-18T13:20:00Z",
+        "status": "open",
+        "ticket_type": "client_pause",
+        "title": "Family away Dec 18 to 27, Walter Kim",
+        "waiting_on": null
+      }
+    },
+    "2": {
+      "candidates": [
+        {
+          "caregiver_name": "Lena Ortiz",
+          "caregiver_ref": "DEMO-CG-100",
+          "id": 1,
+          "phone": "(512) 555-0120",
+          "rank": 1,
+          "status": "declined",
+          "ticket_id": 2
+        },
+        {
+          "caregiver_name": "Sam Whitaker",
+          "caregiver_ref": "DEMO-CG-121",
+          "id": 2,
+          "phone": "(512) 555-0129",
+          "rank": 2,
+          "status": "no_response",
+          "ticket_id": 2
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T20:20:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 4,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "no_answer",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 2,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T19:55:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 3,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "no_answer",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 2,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T19:40:00Z",
+          "contact_name": "Lena Ortiz",
+          "contact_ref": null,
+          "id": 2,
+          "kind": "call_out",
+          "note": "Has a class until 6",
+          "outcome": "reached_no",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 2,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 6,
+          "key": "cover",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 2
+        },
+        {
+          "done_at": null,
+          "id": 7,
+          "key": "tell_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 2
+        },
+        {
+          "done_at": null,
+          "id": 8,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 2
+        },
+        {
+          "done_at": null,
+          "id": 9,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 2
+        },
+        {
+          "done_at": null,
+          "id": 10,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 2
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:20:00Z",
+          "id": 4,
+          "made_by": "rule",
+          "text": "Widen the search",
+          "ticket_id": 2
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:20:00Z",
+          "id": 5,
+          "made_by": "rule",
+          "text": "Tell the client",
+          "ticket_id": 2
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:20:00Z",
+          "id": 6,
+          "made_by": "rule",
+          "text": "Escalate to on-call",
+          "ticket_id": 2
+        },
+        {
+          "done_at": "2026-12-17T19:55:00Z",
+          "due_at": "2026-12-17T19:40:00Z",
+          "id": 2,
+          "made_by": "rule",
+          "text": "Call Sam Whitaker",
+          "ticket_id": 2
+        },
+        {
+          "done_at": "2026-12-17T20:20:00Z",
+          "due_at": "2026-12-17T20:10:00Z",
+          "id": 3,
+          "made_by": "rule",
+          "text": "Call Sam Whitaker again",
+          "ticket_id": 2
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Vik Basu",
+        "client_ref": "DEMO-CL-8",
+        "closed_at": null,
+        "flagged": true,
+        "follow_up_at": null,
+        "id": 2,
+        "opened_at": "2026-12-17T19:25:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-17T22:00:00Z",
+        "status": "ready",
+        "ticket_type": "call_off",
+        "title": "Call-off: today 4 PM, Vik Basu",
+        "waiting_on": null
+      }
+    },
+    "3": {
+      "candidates": [],
+      "events": [],
+      "links": [],
+      "plan": [
+        {
+          "done_at": "2026-12-17T16:40:00Z",
+          "id": 11,
+          "key": "care_plan",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Get the care plan and hours",
+          "ticket_id": 3
+        },
+        {
+          "done_at": null,
+          "id": 12,
+          "key": "cover",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Find caregivers who fit",
+          "ticket_id": 3
+        },
+        {
+          "done_at": null,
+          "id": 13,
+          "key": "meet",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Set up the meet and greet",
+          "ticket_id": 3
+        },
+        {
+          "done_at": null,
+          "id": 14,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Add the schedule in WellSky",
+          "ticket_id": 3
+        },
+        {
+          "done_at": null,
+          "id": 15,
+          "key": "first_shift",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Confirm the first shift with both",
+          "ticket_id": 3
+        },
+        {
+          "done_at": null,
+          "id": 16,
+          "key": "close",
+          "note": null,
+          "position": 5,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 3
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": null,
+          "id": 7,
+          "made_by": "user",
+          "text": "Match a caregiver for Mon/Wed/Fri mornings",
+          "ticket_id": 3
+        },
+        {
+          "done_at": null,
+          "due_at": null,
+          "id": 8,
+          "made_by": "user",
+          "text": "Send the welcome packet",
+          "ticket_id": 3
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Harold Greene",
+        "client_ref": "DEMO-CL-13",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 3,
+        "opened_at": "2026-12-17T20:10:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-21T15:00:00Z",
+        "status": "open",
+        "ticket_type": "new_client",
+        "title": "New client start: Harold Greene, Monday",
+        "waiting_on": null
+      }
+    },
+    "4": {
+      "candidates": [
+        {
+          "caregiver_name": "Dana Pruitt",
+          "caregiver_ref": "DEMO-CG-110",
+          "id": 3,
+          "phone": "(512) 555-0121",
+          "rank": 1,
+          "status": "trying",
+          "ticket_id": 4
+        },
+        {
+          "caregiver_name": "Omar Fields",
+          "caregiver_ref": "DEMO-CG-111",
+          "id": 4,
+          "phone": "(512) 555-0128",
+          "rank": 2,
+          "status": "untried",
+          "ticket_id": 4
+        },
+        {
+          "caregiver_name": "Keisha Lamb",
+          "caregiver_ref": "DEMO-CG-112",
+          "id": 5,
+          "phone": "(512) 555-0135",
+          "rank": 3,
+          "status": "untried",
+          "ticket_id": 4
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T20:15:00Z",
+          "contact_name": "Dana Pruitt",
+          "contact_ref": null,
+          "id": 5,
+          "kind": "call_out",
+          "note": "Left voicemail about Friday 8 AM",
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "voice",
+          "ticket_id": 4,
+          "transcript": "Called Dana Pruitt about Mrs. Alder's Friday shift, left voicemail, try Omar next."
+        }
+      ],
+      "links": [
+        {
+          "from_client": "Walter Kim",
+          "from_step": 91,
+          "from_text": "Offer Tasha Reed other shifts",
+          "from_ticket": 17,
+          "to_client": "Ruth Alder",
+          "to_step": 88,
+          "to_text": "Ask Tasha Reed to take a shift",
+          "to_ticket": 4
+        }
+      ],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 88,
+          "key": "x1",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Ask Tasha Reed to take a shift",
+          "ticket_id": 4
+        },
+        {
+          "done_at": null,
+          "id": 17,
+          "key": "cover",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 4
+        },
+        {
+          "done_at": null,
+          "id": 18,
+          "key": "tell_client",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 4
+        },
+        {
+          "done_at": null,
+          "id": 19,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 4
+        },
+        {
+          "done_at": null,
+          "id": 20,
+          "key": "wellsky",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 4
+        },
+        {
+          "done_at": null,
+          "id": 21,
+          "key": "close",
+          "note": null,
+          "position": 5,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 4
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:15:00Z",
+          "id": 9,
+          "made_by": "rule",
+          "text": "Text Dana Pruitt",
+          "ticket_id": 4
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:45:00Z",
+          "id": 10,
+          "made_by": "rule",
+          "text": "Call Omar Fields if Dana Pruitt hasn't replied",
+          "ticket_id": 4
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Ruth Alder",
+        "client_ref": "DEMO-CL-10",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T20:45:00Z",
+        "id": 4,
+        "opened_at": "2026-12-17T20:00:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-18T14:00:00Z",
+        "status": "blocked",
+        "ticket_type": "call_off",
+        "title": "Call-off: Friday 8 AM, Ruth Alder",
+        "waiting_on": "Dana Pruitt"
+      }
+    },
+    "5": {
+      "candidates": [
+        {
+          "caregiver_name": "Keisha Lamb",
+          "caregiver_ref": "DEMO-CG-110",
+          "id": 6,
+          "phone": "(512) 555-0121",
+          "rank": 1,
+          "status": "untried",
+          "ticket_id": 5
+        },
+        {
+          "caregiver_name": "Rosa Delgado",
+          "caregiver_ref": "DEMO-CG-121",
+          "id": 7,
+          "phone": "(512) 555-0129",
+          "rank": 2,
+          "status": "untried",
+          "ticket_id": 5
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T20:25:00Z",
+          "contact_name": "Keisha Lamb",
+          "contact_ref": null,
+          "id": 6,
+          "kind": "call_out",
+          "note": "Checking with her family first",
+          "outcome": "will_call_back",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 5,
+          "transcript": null
+        }
+      ],
+      "links": [
+        {
+          "from_client": "Walter Kim",
+          "from_step": 91,
+          "from_text": "Offer Tasha Reed other shifts",
+          "from_ticket": 17,
+          "to_client": "Ed Marsh",
+          "to_step": 89,
+          "to_text": "Ask Tasha Reed to take a shift",
+          "to_ticket": 5
+        }
+      ],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 89,
+          "key": "x1",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Ask Tasha Reed to take a shift",
+          "ticket_id": 5
+        },
+        {
+          "done_at": null,
+          "id": 22,
+          "key": "cover",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 5
+        },
+        {
+          "done_at": null,
+          "id": 23,
+          "key": "tell_client",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 5
+        },
+        {
+          "done_at": null,
+          "id": 24,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 5
+        },
+        {
+          "done_at": null,
+          "id": 25,
+          "key": "wellsky",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 5
+        },
+        {
+          "done_at": null,
+          "id": 26,
+          "key": "close",
+          "note": null,
+          "position": 5,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 5
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T22:30:00Z",
+          "id": 11,
+          "made_by": "rule",
+          "text": "Call Keisha Lamb back",
+          "ticket_id": 5
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Ed Marsh",
+        "client_ref": "DEMO-CL-8",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T22:30:00Z",
+        "id": 5,
+        "opened_at": "2026-12-17T19:10:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-20T04:00:00Z",
+        "status": "blocked",
+        "ticket_type": "call_off",
+        "title": "Open shift: Saturday overnight, Ed Marsh",
+        "waiting_on": "Keisha Lamb"
+      }
+    },
+    "6": {
+      "candidates": [
+        {
+          "caregiver_name": "Omar Fields",
+          "caregiver_ref": "DEMO-CG-110",
+          "id": 8,
+          "phone": "(512) 555-0121",
+          "rank": 1,
+          "status": "trying",
+          "ticket_id": 6
+        },
+        {
+          "caregiver_name": "Rosa Delgado",
+          "caregiver_ref": "DEMO-CG-121",
+          "id": 9,
+          "phone": "(512) 555-0129",
+          "rank": 2,
+          "status": "untried",
+          "ticket_id": 6
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T20:30:00Z",
+          "contact_name": "Omar Fields",
+          "contact_ref": null,
+          "id": 7,
+          "kind": "text_out",
+          "note": "Asked if he can take Friday 9 to 1",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 6,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": null,
+          "id": 27,
+          "key": "cover",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 6
+        },
+        {
+          "done_at": null,
+          "id": 28,
+          "key": "tell_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 6
+        },
+        {
+          "done_at": null,
+          "id": 29,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 6
+        },
+        {
+          "done_at": null,
+          "id": 30,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 6
+        },
+        {
+          "done_at": null,
+          "id": 31,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 6
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T21:00:00Z",
+          "id": 12,
+          "made_by": "rule",
+          "text": "Call Rosa Delgado if Omar Fields hasn't replied",
+          "ticket_id": 6
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Joan Pike",
+        "client_ref": "DEMO-CL-9",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T21:00:00Z",
+        "id": 6,
+        "opened_at": "2026-12-17T20:05:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-18T15:00:00Z",
+        "status": "blocked",
+        "ticket_type": "call_off",
+        "title": "Call-off: Friday 9 AM, Joan Pike",
+        "waiting_on": "Omar Fields"
+      }
+    },
+    "7": {
+      "candidates": [],
+      "events": [
+        {
+          "at": "2026-12-17T20:28:00Z",
+          "contact_name": "Rosa Delgado",
+          "contact_ref": null,
+          "id": 9,
+          "kind": "shift_change",
+          "note": "Moved Mon/Wed 9 to 1 to Tue/Thu 9 to 1, same caregiver",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 7,
+          "transcript": null
+        },
+        {
+          "at": "2026-12-17T20:10:00Z",
+          "contact_name": "Mae Ito",
+          "contact_ref": null,
+          "id": 8,
+          "kind": "call_in",
+          "note": "Wants Tue/Thu instead of Mon/Wed from next week",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 7,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": "2026-12-17T20:28:00Z",
+          "id": 32,
+          "key": "new_time",
+          "note": "Shift changed",
+          "position": 0,
+          "skipped": false,
+          "text": "Confirm the hours with the family",
+          "ticket_id": 7
+        },
+        {
+          "done_at": "2026-12-17T20:28:00Z",
+          "id": 33,
+          "key": "cover",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Find caregivers for every shift",
+          "ticket_id": 7
+        },
+        {
+          "done_at": null,
+          "id": 34,
+          "key": "tell_client",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 7
+        },
+        {
+          "done_at": null,
+          "id": 35,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shifts in WellSky",
+          "ticket_id": 7
+        },
+        {
+          "done_at": null,
+          "id": 36,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 7
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:28:00Z",
+          "id": 14,
+          "made_by": "rule",
+          "text": "Notify the client",
+          "ticket_id": 7
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T20:28:00Z",
+          "id": 15,
+          "made_by": "rule",
+          "text": "Notify the caregiver",
+          "ticket_id": 7
+        },
+        {
+          "done_at": null,
+          "due_at": null,
+          "id": 16,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 7
+        },
+        {
+          "done_at": "2026-12-17T20:28:00Z",
+          "due_at": "2026-12-17T20:10:00Z",
+          "id": 13,
+          "made_by": "rule",
+          "text": "Reply to Mae Ito",
+          "ticket_id": 7
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Mae Ito",
+        "client_ref": "DEMO-CL-7",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 7,
+        "opened_at": "2026-12-17T17:20:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-21T16:00:00Z",
+        "status": "working",
+        "ticket_type": "schedule_change",
+        "title": "Schedule change: Mae Ito to Tue/Thu",
+        "waiting_on": null
+      }
+    },
+    "8": {
+      "candidates": [],
+      "events": [
+        {
+          "at": "2026-12-17T19:45:00Z",
+          "contact_name": null,
+          "contact_ref": null,
+          "id": 10,
+          "kind": "note",
+          "note": "Daughter wants a call before 5 about the new aide",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 8,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": "2026-12-17T19:45:00Z",
+          "id": 37,
+          "key": "hear",
+          "note": null,
+          "position": 0,
+          "skipped": false,
+          "text": "Hear the client out",
+          "ticket_id": 8
+        },
+        {
+          "done_at": null,
+          "id": 38,
+          "key": "check_caregiver",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Talk with the caregiver",
+          "ticket_id": 8
+        },
+        {
+          "done_at": null,
+          "id": 39,
+          "key": "fix",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Fix it or escalate",
+          "ticket_id": 8
+        },
+        {
+          "done_at": null,
+          "id": 40,
+          "key": "follow_up",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Follow up with the client",
+          "ticket_id": 8
+        },
+        {
+          "done_at": null,
+          "id": 41,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 8
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T23:00:00Z",
+          "id": 17,
+          "made_by": "rule",
+          "text": "Follow up: Daughter wants a call before 5 about the new aide",
+          "ticket_id": 8
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Ted Brooks",
+        "client_ref": "DEMO-CL-10",
+        "closed_at": null,
+        "flagged": false,
+        "follow_up_at": "2026-12-17T23:00:00Z",
+        "id": 8,
+        "opened_at": "2026-12-17T19:40:00Z",
+        "outcome_note": null,
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": null,
+        "status": "working",
+        "ticket_type": "client_issue",
+        "title": "Ted Brooks' daughter wants a call",
+        "waiting_on": null
+      }
+    },
+    "9": {
+      "candidates": [
+        {
+          "caregiver_name": "Omar Fields",
+          "caregiver_ref": "DEMO-CG-110",
+          "id": 10,
+          "phone": "(512) 555-0121",
+          "rank": 1,
+          "status": "accepted",
+          "ticket_id": 9
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-12-17T15:20:00Z",
+          "contact_name": "Omar Fields",
+          "contact_ref": null,
+          "id": 11,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 9,
+          "transcript": null
+        }
+      ],
+      "links": [],
+      "plan": [
+        {
+          "done_at": "2026-12-17T15:20:00Z",
+          "id": 42,
+          "key": "cover",
+          "note": "Omar Fields said yes",
+          "position": 0,
+          "skipped": false,
+          "text": "Find a caregiver to cover",
+          "ticket_id": 9
+        },
+        {
+          "done_at": null,
+          "id": 43,
+          "key": "tell_client",
+          "note": null,
+          "position": 1,
+          "skipped": false,
+          "text": "Alert the family",
+          "ticket_id": 9
+        },
+        {
+          "done_at": null,
+          "id": 44,
+          "key": "tell_caregiver",
+          "note": null,
+          "position": 2,
+          "skipped": false,
+          "text": "Confirm the time with the caregiver",
+          "ticket_id": 9
+        },
+        {
+          "done_at": null,
+          "id": 45,
+          "key": "wellsky",
+          "note": null,
+          "position": 3,
+          "skipped": false,
+          "text": "Update the shift in WellSky",
+          "ticket_id": 9
+        },
+        {
+          "done_at": "2026-12-17T15:40:00Z",
+          "id": 46,
+          "key": "close",
+          "note": null,
+          "position": 4,
+          "skipped": false,
+          "text": "Close the ticket",
+          "ticket_id": 9
+        }
+      ],
+      "related": [],
+      "steps": [
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T15:20:00Z",
+          "id": 18,
+          "made_by": "rule",
+          "text": "Update the shift in WellSky",
+          "ticket_id": 9
+        },
+        {
+          "done_at": null,
+          "due_at": "2026-12-17T15:20:00Z",
+          "id": 19,
+          "made_by": "rule",
+          "text": "Confirm with the client",
+          "ticket_id": 9
+        },
+        {
+          "done_at": null,
+          "due_at": null,
+          "id": 20,
+          "made_by": "rule",
+          "text": "Close the ticket",
+          "ticket_id": 9
+        }
+      ],
+      "ticket": {
+        "cause_note": null,
+        "caused_by": null,
+        "client_name": "Ruth Alder",
+        "client_ref": "DEMO-CL-10",
+        "closed_at": "2026-12-17T15:40:00Z",
+        "flagged": false,
+        "follow_up_at": null,
+        "id": 9,
+        "opened_at": "2026-12-17T15:10:00Z",
+        "outcome_note": "Covered by Omar Fields",
+        "priority": 0,
+        "shift_ref": null,
+        "shift_start": "2026-12-17T16:00:00Z",
+        "status": "resolved",
+        "ticket_type": "call_off",
+        "title": "Call-off: today 10 AM, Ruth Alder",
+        "waiting_on": null
+      }
+    }
+  },
+  "now": "2026-12-17T20:40:00Z",
+  "plans": {
+    "lanes": [
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:08:00Z",
+            "id": 55,
+            "made_by": "rule",
+            "text": "Text Sam Whitaker",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:38:00Z",
+            "id": 56,
+            "made_by": "rule",
+            "text": "Try Sam Whitaker again",
+            "ticket_id": 14
+          }
+        ],
+        "column": "overdue",
+        "last_event": {
+          "at": "2026-12-17T20:08:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 25,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 14,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": "2026-12-17T17:45:00Z",
+            "id": 67,
+            "key": "new_time",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Confirm the hours with the family",
+            "ticket_id": 14
+          },
+          {
+            "done_at": "2026-12-17T18:00:00Z",
+            "id": 72,
+            "key": "x1",
+            "note": "Dec 25 day and night",
+            "position": 1,
+            "skipped": false,
+            "text": "Call Maria Ortiz",
+            "ticket_id": 14
+          },
+          {
+            "done_at": "2026-12-17T18:20:00Z",
+            "id": 73,
+            "key": "x2",
+            "note": "From Ann Lowe: Dec 26 day",
+            "position": 2,
+            "skipped": false,
+            "text": "Call Keisha Lamb",
+            "ticket_id": 14
+          },
+          {
+            "done_at": "2026-12-17T19:05:00Z",
+            "id": 82,
+            "key": "x3",
+            "note": "Dec 26 night",
+            "position": 3,
+            "skipped": false,
+            "text": "Ask Dana Pruitt to take a shift",
+            "ticket_id": 14
+          },
+          {
+            "done_at": "2026-12-17T19:45:00Z",
+            "id": 90,
+            "key": "x4",
+            "note": "Dec 27 day and night",
+            "position": 4,
+            "skipped": false,
+            "text": "Ask Tasha Reed to take a shift",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "id": 92,
+            "key": "x5",
+            "note": "Left a voicemail",
+            "position": 5,
+            "skipped": true,
+            "text": "Call Omar Fields",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "id": 93,
+            "key": "x6",
+            "note": "Left a voicemail",
+            "position": 6,
+            "skipped": true,
+            "text": "Call Sam Whitaker",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "id": 68,
+            "key": "cover",
+            "note": null,
+            "position": 7,
+            "skipped": true,
+            "text": "Find caregivers for every shift",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "id": 69,
+            "key": "tell_client",
+            "note": null,
+            "position": 8,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "id": 70,
+            "key": "wellsky",
+            "note": null,
+            "position": 9,
+            "skipped": false,
+            "text": "Update the shifts in WellSky",
+            "ticket_id": 14
+          },
+          {
+            "done_at": null,
+            "id": 71,
+            "key": "close",
+            "note": null,
+            "position": 10,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 14
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Carol Webb",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:38:00Z",
+          "id": 14,
+          "opened_at": "2026-12-17T17:35:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-24T13:00:00Z",
+          "status": "blocked",
+          "ticket_type": "schedule_change",
+          "title": "Double coverage Dec 24 to 27, Carol Webb",
+          "waiting_on": "Sam Whitaker"
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:20:00Z",
+            "id": 1,
+            "made_by": "rule",
+            "text": "Follow up with Priya Nair",
+            "ticket_id": 1
+          }
+        ],
+        "column": "overdue",
+        "last_event": {
+          "at": "2026-12-17T19:50:00Z",
+          "contact_name": "Priya Nair",
+          "contact_ref": null,
+          "id": 1,
+          "kind": "text_out",
+          "note": "Asked for her mileage log from last week",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 1,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": "2026-12-17T19:00:00Z",
+            "id": 1,
+            "key": "hear",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Hear the caregiver out",
+            "ticket_id": 1
+          },
+          {
+            "done_at": null,
+            "id": 2,
+            "key": "check_client",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Check in with the client",
+            "ticket_id": 1
+          },
+          {
+            "done_at": null,
+            "id": 3,
+            "key": "decide",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Decide what happens next",
+            "ticket_id": 1
+          },
+          {
+            "done_at": null,
+            "id": 4,
+            "key": "write_up",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Write up a note",
+            "ticket_id": 1
+          },
+          {
+            "done_at": null,
+            "id": 5,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 1
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Mae Ito",
+          "client_ref": "DEMO-CL-7",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:20:00Z",
+          "id": 1,
+          "opened_at": "2026-12-17T18:40:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": null,
+          "status": "blocked",
+          "ticket_type": "caregiver_issue",
+          "title": "Mileage question from Priya Nair",
+          "waiting_on": "Priya Nair"
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:20:00Z",
+            "id": 4,
+            "made_by": "rule",
+            "text": "Widen the search",
+            "ticket_id": 2
+          },
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:20:00Z",
+            "id": 5,
+            "made_by": "rule",
+            "text": "Tell the client",
+            "ticket_id": 2
+          },
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:20:00Z",
+            "id": 6,
+            "made_by": "rule",
+            "text": "Escalate to on-call",
+            "ticket_id": 2
+          }
+        ],
+        "column": "ready",
+        "last_event": {
+          "at": "2026-12-17T20:20:00Z",
+          "contact_name": "Sam Whitaker",
+          "contact_ref": null,
+          "id": 4,
+          "kind": "call_out",
+          "note": null,
+          "outcome": "no_answer",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 2,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": null,
+            "id": 6,
+            "key": "cover",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Find a caregiver to cover",
+            "ticket_id": 2
+          },
+          {
+            "done_at": null,
+            "id": 7,
+            "key": "tell_client",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 2
+          },
+          {
+            "done_at": null,
+            "id": 8,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Confirm the time with the caregiver",
+            "ticket_id": 2
+          },
+          {
+            "done_at": null,
+            "id": 9,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 2
+          },
+          {
+            "done_at": null,
+            "id": 10,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 2
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Vik Basu",
+          "client_ref": "DEMO-CL-8",
+          "closed_at": null,
+          "flagged": true,
+          "follow_up_at": null,
+          "id": 2,
+          "opened_at": "2026-12-17T19:25:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T22:00:00Z",
+          "status": "ready",
+          "ticket_type": "call_off",
+          "title": "Call-off: today 4 PM, Vik Basu",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [],
+        "column": "ready",
+        "last_event": null,
+        "plan": [
+          {
+            "done_at": null,
+            "id": 84,
+            "key": "confirm",
+            "note": null,
+            "position": 0,
+            "skipped": true,
+            "text": "Confirm with the family",
+            "ticket_id": 17
+          },
+          {
+            "done_at": "2026-12-17T19:28:00Z",
+            "id": 85,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Tell the caregiver",
+            "ticket_id": 17
+          },
+          {
+            "done_at": "2026-12-17T19:30:00Z",
+            "id": 91,
+            "key": "x1",
+            "note": "Asking about 3 other cases",
+            "position": 2,
+            "skipped": false,
+            "text": "Offer Tasha Reed other shifts",
+            "ticket_id": 17
+          },
+          {
+            "done_at": null,
+            "id": 86,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Update the shifts in WellSky",
+            "ticket_id": 17
+          },
+          {
+            "done_at": null,
+            "id": 87,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 17
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Walter Kim",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 17,
+          "opened_at": "2026-12-17T19:25:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T13:20:00Z",
+          "status": "open",
+          "ticket_type": "client_pause",
+          "title": "Family away Dec 18 to 27, Walter Kim",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [],
+        "column": "ready",
+        "last_event": null,
+        "plan": [
+          {
+            "done_at": null,
+            "id": 74,
+            "key": "cover",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Find coverage",
+            "ticket_id": 15
+          },
+          {
+            "done_at": null,
+            "id": 75,
+            "key": "tell_client",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 15
+          },
+          {
+            "done_at": null,
+            "id": 76,
+            "key": "wellsky",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 15
+          },
+          {
+            "done_at": null,
+            "id": 77,
+            "key": "close",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 15
+          }
+        ],
+        "ticket": {
+          "cause_note": "Keisha Lamb moved to cover Carol Webb",
+          "caused_by": 14,
+          "client_name": "Ann Lowe",
+          "client_ref": "DEMO-CL-AL",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 15,
+          "opened_at": "2026-12-17T18:20:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-26T13:00:00Z",
+          "status": "open",
+          "ticket_type": "call_off",
+          "title": "Open shift: Sat 1 PM, Ann Lowe",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [],
+        "column": "ready",
+        "last_event": null,
+        "plan": [
+          {
+            "done_at": "2026-12-17T18:42:00Z",
+            "id": 78,
+            "key": "confirm",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Confirm with the family",
+            "ticket_id": 16
+          },
+          {
+            "done_at": "2026-12-17T18:50:00Z",
+            "id": 79,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Tell the caregiver",
+            "ticket_id": 16
+          },
+          {
+            "done_at": "2026-12-17T18:55:00Z",
+            "id": 83,
+            "key": "x1",
+            "note": "Asking about 1 other case",
+            "position": 2,
+            "skipped": false,
+            "text": "Offer Dana Pruitt other shifts",
+            "ticket_id": 16
+          },
+          {
+            "done_at": null,
+            "id": 80,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Update the shifts in WellSky",
+            "ticket_id": 16
+          },
+          {
+            "done_at": null,
+            "id": 81,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 16
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Nora Quinn",
+          "client_ref": "DEMO-CL-50",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 16,
+          "opened_at": "2026-12-17T18:40:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-26T13:00:00Z",
+          "status": "open",
+          "ticket_type": "client_pause",
+          "title": "No care Sat Dec 26, Nora Quinn",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": null,
+            "id": 7,
+            "made_by": "user",
+            "text": "Match a caregiver for Mon/Wed/Fri mornings",
+            "ticket_id": 3
+          },
+          {
+            "done_at": null,
+            "due_at": null,
+            "id": 8,
+            "made_by": "user",
+            "text": "Send the welcome packet",
+            "ticket_id": 3
+          }
+        ],
+        "column": "ready",
+        "last_event": null,
+        "plan": [
+          {
+            "done_at": "2026-12-17T16:40:00Z",
+            "id": 11,
+            "key": "care_plan",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Get the care plan and hours",
+            "ticket_id": 3
+          },
+          {
+            "done_at": null,
+            "id": 12,
+            "key": "cover",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Find caregivers who fit",
+            "ticket_id": 3
+          },
+          {
+            "done_at": null,
+            "id": 13,
+            "key": "meet",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Set up the meet and greet",
+            "ticket_id": 3
+          },
+          {
+            "done_at": null,
+            "id": 14,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Add the schedule in WellSky",
+            "ticket_id": 3
+          },
+          {
+            "done_at": null,
+            "id": 15,
+            "key": "first_shift",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Confirm the first shift with both",
+            "ticket_id": 3
+          },
+          {
+            "done_at": null,
+            "id": 16,
+            "key": "close",
+            "note": null,
+            "position": 5,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 3
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Harold Greene",
+          "client_ref": "DEMO-CL-13",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 3,
+          "opened_at": "2026-12-17T20:10:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-21T15:00:00Z",
+          "status": "open",
+          "ticket_type": "new_client",
+          "title": "New client start: Harold Greene, Monday",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T23:00:00Z",
+            "id": 17,
+            "made_by": "rule",
+            "text": "Follow up: Daughter wants a call before 5 about the new aide",
+            "ticket_id": 8
+          }
+        ],
+        "column": "working",
+        "last_event": {
+          "at": "2026-12-17T19:45:00Z",
+          "contact_name": null,
+          "contact_ref": null,
+          "id": 10,
+          "kind": "note",
+          "note": "Daughter wants a call before 5 about the new aide",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 8,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": "2026-12-17T19:45:00Z",
+            "id": 37,
+            "key": "hear",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Hear the client out",
+            "ticket_id": 8
+          },
+          {
+            "done_at": null,
+            "id": 38,
+            "key": "check_caregiver",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Talk with the caregiver",
+            "ticket_id": 8
+          },
+          {
+            "done_at": null,
+            "id": 39,
+            "key": "fix",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Fix it or escalate",
+            "ticket_id": 8
+          },
+          {
+            "done_at": null,
+            "id": 40,
+            "key": "follow_up",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Follow up with the client",
+            "ticket_id": 8
+          },
+          {
+            "done_at": null,
+            "id": 41,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 8
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Ted Brooks",
+          "client_ref": "DEMO-CL-10",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T23:00:00Z",
+          "id": 8,
+          "opened_at": "2026-12-17T19:40:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": null,
+          "status": "working",
+          "ticket_type": "client_issue",
+          "title": "Ted Brooks' daughter wants a call",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [],
+        "column": "working",
+        "last_event": {
+          "at": "2026-12-17T20:00:00Z",
+          "contact_name": "Rosa Delgado",
+          "contact_ref": null,
+          "id": 13,
+          "kind": "call_out",
+          "note": "Can do 7 to 11",
+          "outcome": "reached_yes",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 10,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": "2026-12-17T20:00:00Z",
+            "id": 47,
+            "key": "cover",
+            "note": "Rosa Delgado said yes",
+            "position": 0,
+            "skipped": false,
+            "text": "Find a caregiver to cover",
+            "ticket_id": 10
+          },
+          {
+            "done_at": "2026-12-17T20:15:00Z",
+            "id": 48,
+            "key": "tell_client",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 10
+          },
+          {
+            "done_at": null,
+            "id": 49,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Confirm the time with the caregiver",
+            "ticket_id": 10
+          },
+          {
+            "done_at": null,
+            "id": 50,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 10
+          },
+          {
+            "done_at": null,
+            "id": 51,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 10
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Lou Grant",
+          "client_ref": "DEMO-CL-9",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 10,
+          "opened_at": "2026-12-17T19:05:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T13:00:00Z",
+          "status": "working",
+          "ticket_type": "call_off",
+          "title": "Call-off: tomorrow 7 AM, Lou Grant",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:28:00Z",
+            "id": 15,
+            "made_by": "rule",
+            "text": "Notify the caregiver",
+            "ticket_id": 7
+          }
+        ],
+        "column": "working",
+        "last_event": {
+          "at": "2026-12-17T20:28:00Z",
+          "contact_name": "Rosa Delgado",
+          "contact_ref": null,
+          "id": 9,
+          "kind": "shift_change",
+          "note": "Moved Mon/Wed 9 to 1 to Tue/Thu 9 to 1, same caregiver",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 7,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": "2026-12-17T20:28:00Z",
+            "id": 32,
+            "key": "new_time",
+            "note": "Shift changed",
+            "position": 0,
+            "skipped": false,
+            "text": "Confirm the hours with the family",
+            "ticket_id": 7
+          },
+          {
+            "done_at": "2026-12-17T20:28:00Z",
+            "id": 33,
+            "key": "cover",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Find caregivers for every shift",
+            "ticket_id": 7
+          },
+          {
+            "done_at": null,
+            "id": 34,
+            "key": "tell_client",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 7
+          },
+          {
+            "done_at": null,
+            "id": 35,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Update the shifts in WellSky",
+            "ticket_id": 7
+          },
+          {
+            "done_at": null,
+            "id": 36,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 7
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Mae Ito",
+          "client_ref": "DEMO-CL-7",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": null,
+          "id": 7,
+          "opened_at": "2026-12-17T17:20:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-21T16:00:00Z",
+          "status": "working",
+          "ticket_type": "schedule_change",
+          "title": "Schedule change: Mae Ito to Tue/Thu",
+          "waiting_on": null
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T19:00:00Z",
+            "id": 38,
+            "made_by": "rule",
+            "text": "Text Dana Holt",
+            "ticket_id": 13
+          },
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:50:00Z",
+            "id": 39,
+            "made_by": "rule",
+            "text": "Try Dana Holt again",
+            "ticket_id": 13
+          }
+        ],
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T19:00:00Z",
+          "contact_name": "Dana Holt",
+          "contact_ref": null,
+          "id": 19,
+          "kind": "call_out",
+          "note": "Asked her to call back about 5 PM",
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "voice",
+          "ticket_id": 13,
+          "transcript": "Left Dana Holt a voicemail about Betty Shaw's 5 PM, check back in a bit."
+        },
+        "plan": [
+          {
+            "done_at": null,
+            "id": 62,
+            "key": "cover",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Find coverage",
+            "ticket_id": 13
+          },
+          {
+            "done_at": null,
+            "id": 63,
+            "key": "tell_client",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 13
+          },
+          {
+            "done_at": null,
+            "id": 64,
+            "key": "wellsky",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 13
+          },
+          {
+            "done_at": null,
+            "id": 65,
+            "key": "close",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 13
+          }
+        ],
+        "ticket": {
+          "cause_note": "Aisha Grant moved to cover Frank Dunn",
+          "caused_by": 12,
+          "client_name": "Betty Shaw",
+          "client_ref": "DEMO-CL-B",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:50:00Z",
+          "id": 13,
+          "opened_at": "2026-12-17T18:25:00Z",
+          "outcome_note": null,
+          "priority": 1,
+          "shift_ref": null,
+          "shift_start": "2026-12-17T23:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Open shift: today 11 PM, Betty Shaw",
+          "waiting_on": "Dana Holt"
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:15:00Z",
+            "id": 9,
+            "made_by": "rule",
+            "text": "Text Dana Pruitt",
+            "ticket_id": 4
+          },
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T20:45:00Z",
+            "id": 10,
+            "made_by": "rule",
+            "text": "Call Omar Fields if Dana Pruitt hasn't replied",
+            "ticket_id": 4
+          }
+        ],
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T20:15:00Z",
+          "contact_name": "Dana Pruitt",
+          "contact_ref": null,
+          "id": 5,
+          "kind": "call_out",
+          "note": "Left voicemail about Friday 8 AM",
+          "outcome": "voicemail",
+          "phone": null,
+          "source": "voice",
+          "ticket_id": 4,
+          "transcript": "Called Dana Pruitt about Mrs. Alder's Friday shift, left voicemail, try Omar next."
+        },
+        "plan": [
+          {
+            "done_at": null,
+            "id": 88,
+            "key": "x1",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Ask Tasha Reed to take a shift",
+            "ticket_id": 4
+          },
+          {
+            "done_at": null,
+            "id": 17,
+            "key": "cover",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Find a caregiver to cover",
+            "ticket_id": 4
+          },
+          {
+            "done_at": null,
+            "id": 18,
+            "key": "tell_client",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 4
+          },
+          {
+            "done_at": null,
+            "id": 19,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Confirm the time with the caregiver",
+            "ticket_id": 4
+          },
+          {
+            "done_at": null,
+            "id": 20,
+            "key": "wellsky",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 4
+          },
+          {
+            "done_at": null,
+            "id": 21,
+            "key": "close",
+            "note": null,
+            "position": 5,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 4
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Ruth Alder",
+          "client_ref": "DEMO-CL-10",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T20:45:00Z",
+          "id": 4,
+          "opened_at": "2026-12-17T20:00:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T14:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Call-off: Friday 8 AM, Ruth Alder",
+          "waiting_on": "Dana Pruitt"
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T21:00:00Z",
+            "id": 12,
+            "made_by": "rule",
+            "text": "Call Rosa Delgado if Omar Fields hasn't replied",
+            "ticket_id": 6
+          }
+        ],
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T20:30:00Z",
+          "contact_name": "Omar Fields",
+          "contact_ref": null,
+          "id": 7,
+          "kind": "text_out",
+          "note": "Asked if he can take Friday 9 to 1",
+          "outcome": null,
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 6,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": null,
+            "id": 27,
+            "key": "cover",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Find a caregiver to cover",
+            "ticket_id": 6
+          },
+          {
+            "done_at": null,
+            "id": 28,
+            "key": "tell_client",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 6
+          },
+          {
+            "done_at": null,
+            "id": 29,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Confirm the time with the caregiver",
+            "ticket_id": 6
+          },
+          {
+            "done_at": null,
+            "id": 30,
+            "key": "wellsky",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 6
+          },
+          {
+            "done_at": null,
+            "id": 31,
+            "key": "close",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 6
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Joan Pike",
+          "client_ref": "DEMO-CL-9",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T21:00:00Z",
+          "id": 6,
+          "opened_at": "2026-12-17T20:05:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-18T15:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Call-off: Friday 9 AM, Joan Pike",
+          "waiting_on": "Omar Fields"
+        }
+      },
+      {
+        "actions": [
+          {
+            "done_at": null,
+            "due_at": "2026-12-17T22:30:00Z",
+            "id": 11,
+            "made_by": "rule",
+            "text": "Call Keisha Lamb back",
+            "ticket_id": 5
+          }
+        ],
+        "column": "blocked",
+        "last_event": {
+          "at": "2026-12-17T20:25:00Z",
+          "contact_name": "Keisha Lamb",
+          "contact_ref": null,
+          "id": 6,
+          "kind": "call_out",
+          "note": "Checking with her family first",
+          "outcome": "will_call_back",
+          "phone": null,
+          "source": "manual",
+          "ticket_id": 5,
+          "transcript": null
+        },
+        "plan": [
+          {
+            "done_at": null,
+            "id": 89,
+            "key": "x1",
+            "note": null,
+            "position": 0,
+            "skipped": false,
+            "text": "Ask Tasha Reed to take a shift",
+            "ticket_id": 5
+          },
+          {
+            "done_at": null,
+            "id": 22,
+            "key": "cover",
+            "note": null,
+            "position": 1,
+            "skipped": false,
+            "text": "Find a caregiver to cover",
+            "ticket_id": 5
+          },
+          {
+            "done_at": null,
+            "id": 23,
+            "key": "tell_client",
+            "note": null,
+            "position": 2,
+            "skipped": false,
+            "text": "Alert the family",
+            "ticket_id": 5
+          },
+          {
+            "done_at": null,
+            "id": 24,
+            "key": "tell_caregiver",
+            "note": null,
+            "position": 3,
+            "skipped": false,
+            "text": "Confirm the time with the caregiver",
+            "ticket_id": 5
+          },
+          {
+            "done_at": null,
+            "id": 25,
+            "key": "wellsky",
+            "note": null,
+            "position": 4,
+            "skipped": false,
+            "text": "Update the shift in WellSky",
+            "ticket_id": 5
+          },
+          {
+            "done_at": null,
+            "id": 26,
+            "key": "close",
+            "note": null,
+            "position": 5,
+            "skipped": false,
+            "text": "Close the ticket",
+            "ticket_id": 5
+          }
+        ],
+        "ticket": {
+          "cause_note": null,
+          "caused_by": null,
+          "client_name": "Ed Marsh",
+          "client_ref": "DEMO-CL-8",
+          "closed_at": null,
+          "flagged": false,
+          "follow_up_at": "2026-12-17T22:30:00Z",
+          "id": 5,
+          "opened_at": "2026-12-17T19:10:00Z",
+          "outcome_note": null,
+          "priority": 0,
+          "shift_ref": null,
+          "shift_start": "2026-12-20T04:00:00Z",
+          "status": "blocked",
+          "ticket_type": "call_off",
+          "title": "Open shift: Saturday overnight, Ed Marsh",
+          "waiting_on": "Keisha Lamb"
+        }
+      }
+    ],
+    "links": [
+      {
+        "from_client": "Carol Webb",
+        "from_step": 73,
+        "from_text": "Call Keisha Lamb",
+        "from_ticket": 14,
+        "to_client": "Ann Lowe",
+        "to_step": 74,
+        "to_text": "Find coverage",
+        "to_ticket": 15
+      },
+      {
+        "from_client": "Nora Quinn",
+        "from_step": 83,
+        "from_text": "Offer Dana Pruitt other shifts",
+        "from_ticket": 16,
+        "to_client": "Carol Webb",
+        "to_step": 82,
+        "to_text": "Ask Dana Pruitt to take a shift",
+        "to_ticket": 14
+      },
+      {
+        "from_client": "Walter Kim",
+        "from_step": 91,
+        "from_text": "Offer Tasha Reed other shifts",
+        "from_ticket": 17,
+        "to_client": "Ruth Alder",
+        "to_step": 88,
+        "to_text": "Ask Tasha Reed to take a shift",
+        "to_ticket": 4
+      },
+      {
+        "from_client": "Walter Kim",
+        "from_step": 91,
+        "from_text": "Offer Tasha Reed other shifts",
+        "from_ticket": 17,
+        "to_client": "Ed Marsh",
+        "to_step": 89,
+        "to_text": "Ask Tasha Reed to take a shift",
+        "to_ticket": 5
+      },
+      {
+        "from_client": "Walter Kim",
+        "from_step": 91,
+        "from_text": "Offer Tasha Reed other shifts",
+        "from_ticket": 17,
+        "to_client": "Carol Webb",
+        "to_step": 90,
+        "to_text": "Ask Tasha Reed to take a shift",
+        "to_ticket": 14
+      }
+    ]
+  },
+  "settings": {
+    "agency_approved_recording": false,
+    "callback_min": 30,
+    "followup_min": 30,
+    "greeting_phrase": "Thank you for calling Home Instead, this is Jay speaking",
+    "greeting_recording_enabled": false,
+    "mic_device": "",
+    "notifications_enabled": true,
+    "ollama_enabled": false,
+    "ollama_model": "llama3.2:3b",
+    "ollama_url": "http://127.0.0.1:11434",
+    "ptt_shortcut": "Ctrl+Alt+Space",
+    "silence_stop_secs": 45,
+    "transcript_retention_days": 30,
+    "type_shortcut": "Ctrl+Alt+Shift+Space",
+    "urgent_followup_min": 15,
+    "urgent_window_hours": 4,
+    "wake_command": "",
+    "wellsky_db_path": "",
+    "wellsky_people_query": "",
+    "whisper_cli_path": "",
+    "whisper_model_path": ""
+  },
+  "templates": {
+    "call_off": [
+      [
+        "cover",
+        "Find a caregiver to cover"
+      ],
+      [
+        "tell_client",
+        "Alert the family"
+      ],
+      [
+        "tell_caregiver",
+        "Confirm the time with the caregiver"
+      ],
+      [
+        "wellsky",
+        "Update the shift in WellSky"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ],
+    "caregiver_issue": [
+      [
+        "hear",
+        "Hear the caregiver out"
+      ],
+      [
+        "check_client",
+        "Check in with the client"
+      ],
+      [
+        "decide",
+        "Decide what happens next"
+      ],
+      [
+        "write_up",
+        "Write up a note"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ],
+    "client_issue": [
+      [
+        "hear",
+        "Hear the client out"
+      ],
+      [
+        "check_caregiver",
+        "Talk with the caregiver"
+      ],
+      [
+        "fix",
+        "Fix it or escalate"
+      ],
+      [
+        "follow_up",
+        "Follow up with the client"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ],
+    "client_pause": [
+      [
+        "confirm",
+        "Confirm with the family"
+      ],
+      [
+        "tell_caregiver",
+        "Tell the caregiver"
+      ],
+      [
+        "wellsky",
+        "Update the shifts in WellSky"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ],
+    "new_client": [
+      [
+        "care_plan",
+        "Get the care plan and hours"
+      ],
+      [
+        "cover",
+        "Find caregivers who fit"
+      ],
+      [
+        "meet",
+        "Set up the meet and greet"
+      ],
+      [
+        "wellsky",
+        "Add the schedule in WellSky"
+      ],
+      [
+        "first_shift",
+        "Confirm the first shift with both"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ],
+    "other": [
+      [
+        "work",
+        "Work the ticket"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ],
+    "schedule_change": [
+      [
+        "new_time",
+        "Confirm the hours with the family"
+      ],
+      [
+        "cover",
+        "Find caregivers for every shift"
+      ],
+      [
+        "tell_client",
+        "Alert the family"
+      ],
+      [
+        "wellsky",
+        "Update the shifts in WellSky"
+      ],
+      [
+        "close",
+        "Close the ticket"
+      ]
+    ]
+  }
+}

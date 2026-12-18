@@ -1,0 +1,38 @@
+import { invoke } from "@tauri-apps/api/core";
+import { listen } from "@tauri-apps/api/event";
+import type { Api } from "./api";
+
+export const tauriApi: Api = {
+  demo: false,
+  now: () => Date.now(),
+  getBoard: () => invoke("get_board"),
+  getTicket: (id) => invoke("get_ticket", { id }),
+  createTicket: (ticket) => invoke("create_ticket", { ticket }),
+  updateTicket: (ticket) => invoke("update_ticket", { ticket }),
+  setStatus: (id, status, note = null) => invoke("set_status", { id, status, note }),
+  snooze: (id, minutes) => invoke("snooze", { id, minutes }),
+  logEvent: (event) => invoke("log_event", { event }),
+  forkTicket: (ticketId, fork) => invoke("fork_ticket", { ticketId, fork }),
+  getPlans: () => invoke("get_plans"),
+  setPlanStep: (id, mark) => invoke("set_plan_step", { id, mark }),
+  addPlanStep: (ticketId, text) => invoke("add_plan_step", { ticketId, text }),
+  offerCaregiver: (ticketId, offer) => invoke("offer_caregiver", { ticketId, offer }),
+  addStep: (ticketId, text, dueAt = null) => invoke("add_step", { ticketId, text, dueAt }),
+  setStepDone: (id, done) => invoke("set_step_done", { id, done }),
+  addCandidate: (ticketId, candidate) => invoke("add_candidate", { ticketId, candidate }),
+  setCandidateStatus: (id, status) => invoke("set_candidate_status", { id, status }),
+  removeCandidate: (id) => invoke("remove_candidate", { id }),
+  getSettings: () => invoke("get_settings"),
+  saveSettings: (settings) => invoke("save_settings", { settings }),
+  listMicrophones: () => invoke("list_microphones"),
+  parseMemo: (text) => invoke("parse_memo", { text }),
+  startCallRecording: () => invoke("start_call_recording"),
+  stopRecording: (keep) => invoke("stop_recording", { keep }),
+  voiceStatus: () => invoke("voice_status"),
+  endOfDay: () => invoke("end_of_day"),
+  listPeople: () => invoke("list_people"),
+  testWellsky: (path, query) => invoke("test_wellsky", { path, query }),
+  testOllama: (settings) => invoke("test_ollama", { settings }),
+  hideWindow: () => invoke("hide_window"),
+  on: (event, handler) => listen(event, (e) => handler(e.payload as never)),
+};

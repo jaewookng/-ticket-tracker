@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Front-end build output
+dist/
+.vite/
+*.local
+
+# Rust / Tauri build output
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Installers and release files (keep them out of git; attach to a release instead)
+installer/
+*.exe
+*.msi
+*.zip
+
+# Local data: the app's database, recordings and transcripts never go in git
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.wav
+*.mp3
+*.m4a
+recordings/
+transcripts/
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Screenshots are kept outside the repo
+screenshots/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
