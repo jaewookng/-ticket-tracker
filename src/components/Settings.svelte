@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Api } from "../lib/api";
   import { errorText } from "../lib/api";
-  import type { Settings } from "../lib/types";
+  import type { Settings, UpdateInfo, UpdateProgress } from "../lib/types";
   import Icon from "./Icon.svelte";
 
   let {
@@ -16,7 +16,7 @@
     onsaved: (s: Settings) => void;
   } = $props();
 
-  type Tab = "followups" | "voice" | "recording" | "ai" | "wellsky" | "privacy";
+  type Tab = "followups" | "voice" | "recording" | "ai" | "wellsky" | "privacy" | "updates";
   const TABS: { key: Tab; label: string }[] = [
     { key: "followups", label: "Follow-ups" },
     { key: "voice", label: "Voice memos" },
@@ -24,6 +24,7 @@
     { key: "ai", label: "Local AI" },
     { key: "wellsky", label: "WellSky link" },
     { key: "privacy", label: "Privacy" },
+    { key: "updates", label: "Updates" },
   ];
 
   // svelte-ignore state_referenced_locally
@@ -50,6 +51,43 @@
     } finally {
       saving = false;
     }
+  }
+
+  let update = $state<UpdateInfo | null>(null);
+  let updateMsg = $state("");
+  let checking = $state(false);
+  let installing = $state(false);
+  let progress = $state<UpdateProgress | null>(null);
+
+  async function checkUpdate() {
+    checking = true;
+    updateMsg = "";
+    try {
+      update = await api.checkForUpdate();
+      if (!update.available) updateMsg = `You have the newest version (${update.current}).`;
+    } catch (e) {
+      updateMsg = errorText(e);
+    } finally {
+      checking = false;
+    }
+  }
+
+  async function installUpdate() {
+    installing = true;
+    updateMsg = "";
+    const stop = await api.on<UpdateProgress>("update-progress", (p) => (progress = p));
+    try {
+      await api.installUpdate();
+    } catch (e) {
+      updateMsg = errorText(e);
+      installing = false;
+    } finally {
+      stop();
+    }
+  }
+
+  function percent(p: UpdateProgress): string {
+    return p.total ? `${Math.round((p.downloaded / p.total) * 100)}%` : `${Math.round(p.downloaded / 1024)} KB`;
   }
 
   async function test(key: string, action: () => Promise<string>) {
@@ -227,12 +265,40 @@
           >
           {#if testMsg.ws}<span class="muted">{testMsg.ws}</span>{/if}
         </div>
+      {:else if tab === "updates"}
+        <h3>Updates</h3>
+        <p class="muted">
+          Checks for a newer version only when you press the button. Updates are signed, and the app won't install
+          one whose signature doesn't match. Your tickets and settings stay as they are.
+        </p>
+        <div class="testrow">
+          <button class="btn small" onclick={checkUpdate} disabled={checking || installing}>
+            {checking ? "Checking…" : "Check for updates"}
+          </button>
+          {#if updateMsg}<span class="muted">{updateMsg}</span>{/if}
+        </div>
+        {#if update?.available}
+          <div class="notice">
+            <Icon name="download" />
+            <div>
+              <strong>Version {update.available} is ready</strong> (you have {update.current}).
+              {#if update.notes}<p class="small">{update.notes}</p>{/if}
+              <p class="small">The app closes, installs it and opens again. Unsaved settings on this screen are lost.</p>
+            </div>
+          </div>
+          <div class="testrow">
+            <button class="btn primary small" onclick={installUpdate} disabled={installing}>
+              {installing ? "Installing…" : `Install ${update.available}`}
+            </button>
+            {#if installing && progress}<span class="muted">Downloading {percent(progress)}</span>{/if}
+          </div>
+        {/if}
       {:else}
         <h3>Privacy</h3>
         <ul class="facts">
           <li>Tickets live in one file on this computer, outside OneDrive.</li>
           <li>Recordings are deleted right after they're turned into text.</li>
-          <li>The only network address the app talks to is Ollama on this computer, if you turn it on.</li>
+          <li>The app talks to Ollama on this computer, if you turn it on, and to the update address when you press Check for updates. Nothing else.</li>
         </ul>
         <label class="field narrow">
           <span>Delete transcripts after</span>

@@ -285,4 +285,20 @@ export type AppEvent =
   | "voice-error"
   | "voice-discarded"
   | "open-type-memo"
-  | "board-changed";
+  | "board-changed"
+  | "update-progress";
+
+/** What a check for updates found. */
+export interface UpdateInfo {
+  /** Version running now. */
+  current: string;
+  /** Newer version on offer, or null when this one is the newest. */
+  available: string | null;
+  notes: string | null;
+}
+
+/** Bytes downloaded so far while an update downloads. */
+export interface UpdateProgress {
+  downloaded: number;
+  total: number | null;
+}

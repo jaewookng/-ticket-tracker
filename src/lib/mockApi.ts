@@ -488,6 +488,8 @@ export function createMockApi(): Api {
     testWellsky: async () => 0,
     testOllama: async () => sampleDraft("Called Sam at 2:15, left voicemail"),
     hideWindow: async () => {},
+    checkForUpdate: async () => ({ current: "0.1.1", available: null, notes: null }),
+    installUpdate: async () => {},
     on: async (event, handler) => {
       const set = handlers.get(event) ?? new Set<Handler>();
       set.add(handler as Handler);

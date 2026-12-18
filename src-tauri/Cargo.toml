@@ -1,6 +1,6 @@
 [package]
 name = "ticket-tracker"
-version = "0.1.0"
+version = "0.1.1"
 description = "Local ticket tracker for a home care scheduler"
 edition = "2021"
 rust-version = "1.80"
@@ -8,7 +8,8 @@ publish = false
 
 [lib]
 name = "ticket_tracker_lib"
-crate-type = ["staticlib", "cdylib", "rlib"]
+# Desktop only. A cdylib (for mobile) has too many exports for the MinGW linker.
+crate-type = ["rlib"]
 
 [[bin]]
 name = "ticket-tracker"
@@ -31,6 +32,7 @@ tauri = { version = "2", features = ["tray-icon"] }
 tauri-plugin-global-shortcut = "2"
 tauri-plugin-notification = "2"
 tauri-plugin-single-instance = "2"
+tauri-plugin-updater = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 rusqlite = { version = "0.37", features = ["bundled", "chrono"] }

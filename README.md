@@ -84,6 +84,26 @@ npx tauri build --target x86_64-pc-windows-gnu
 The installer installs for the current user only and isn't code-signed, so
 Windows SmartScreen will warn the first time.
 
+## Updates
+
+Settings → Updates has a **Check for updates** button. The app reads
+`latest.json` from the address in `src-tauri/tauri.conf.json`
+(`plugins.updater.endpoints`) and installs a newer installer only if its
+signature matches the public key in that file. It checks only when you press
+the button.
+
+To release a new version:
+
+1. Raise the version in `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml`
+   and `package.json`.
+2. Build with the signing key (kept outside this repo, never commit it):
+   `TAURI_SIGNING_PRIVATE_KEY="$(cat path/to/ticket-tracker.key)" TAURI_SIGNING_PRIVATE_KEY_PASSWORD="" npx tauri build --target x86_64-pc-windows-gnu`
+3. Make `latest.json` with `tools/make_latest_json.py` and upload it with the
+   installer to the update address.
+
+Losing the key means installed copies can't take updates any more; they'd need
+one manual install of a build signed with a new key.
+
 ## Optional pieces
 
 - **whisper.cpp** for voice memos: download `whisper-cli.exe` and a model such as

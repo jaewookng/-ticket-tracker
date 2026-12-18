@@ -32,6 +32,7 @@
     branch: "M4 7h6c4 0 4 10 8 10h2M4 7h16",
     plan: "M4 6h2M4 12h2M4 18h2M9 6h11M9 12h11M9 18h11",
     lock: "M6 11h12v9H6v-9zM8.5 11V8a3.5 3.5 0 0 1 7 0v3",
+    download: "M12 4v11M7 10l5 5 5-5M5 20h14",
   } as const;
   export type IconName = keyof typeof PATHS;
 </script>

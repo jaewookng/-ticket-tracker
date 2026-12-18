@@ -18,6 +18,7 @@ import type {
   Status,
   Ticket,
   TicketDetail,
+  UpdateInfo,
   VoiceStatus,
 } from "./types";
 
@@ -60,6 +61,10 @@ export interface Api {
   testWellsky(path: string, query: string): Promise<number>;
   testOllama(settings: Settings): Promise<MemoDraft>;
   hideWindow(): Promise<void>;
+  /** Asks the update address whether a newer version is out. */
+  checkForUpdate(): Promise<UpdateInfo>;
+  /** Downloads and installs the update found by the last check, then restarts the app. */
+  installUpdate(): Promise<void>;
   on<T>(event: AppEvent, handler: (payload: T) => void): Promise<() => void>;
 }
 

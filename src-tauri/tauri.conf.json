@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Ticket Tracker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "identifier": "local.scheduler.tickettracker",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -27,7 +27,9 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "category": "Productivity",
     "shortDescription": "Local ticket tracker for scheduling cases",
     "copyright": "",
@@ -38,10 +40,25 @@
       "icons/icon.ico"
     ],
     "windows": {
-      "webviewInstallMode": { "type": "downloadBootstrapper", "silent": true },
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
       "nsis": {
         "installMode": "currentUser",
         "displayLanguageSelector": false
+      }
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEEzOUMzRTVGMzdGMUNFREEKUldUYXp2RTNYejZjb3dUMUllTXg2c1pqVDN0Kzd1MFlBWnQ0RHFNM3Y4UnlIVHFoOXJoNXZ0Vk8K",
+      "endpoints": [
+        "https://github.com/jaewookng/ticket-tracker-releases/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
       }
     }
   }

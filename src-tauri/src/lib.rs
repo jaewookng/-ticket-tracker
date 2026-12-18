@@ -13,6 +13,7 @@ pub mod plan;
 pub mod rules;
 mod secret;
 pub mod settings;
+pub mod updater;
 pub mod voice;
 pub mod wellsky;
 pub mod whisper;
@@ -276,6 +277,8 @@ pub fn run() {
             voice::show_main(app);
         }))
         .plugin(tauri_plugin_notification::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
+        .manage(updater::PendingUpdate::default())
         .plugin(
             tauri_plugin_global_shortcut::Builder::new()
                 .with_handler(|app, shortcut, event| on_shortcut(app, shortcut, event.state))
@@ -319,6 +322,8 @@ pub fn run() {
         })
         .invoke_handler(tauri::generate_handler![
             commands::get_board,
+            updater::check_for_update,
+            updater::install_update,
             commands::get_ticket,
             commands::create_ticket,
             commands::update_ticket,
