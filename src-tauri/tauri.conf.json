@@ -55,7 +55,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEEzOUMzRTVGMzdGMUNFREEKUldUYXp2RTNYejZjb3dUMUllTXg2c1pqVDN0Kzd1MFlBWnQ0RHFNM3Y4UnlIVHFoOXJoNXZ0Vk8K",
       "endpoints": [
-        "https://github.com/jaewookng/ticket-tracker-releases/releases/latest/download/latest.json"
+        "https://github.com/jaewookng/-ticket-tracker/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"
